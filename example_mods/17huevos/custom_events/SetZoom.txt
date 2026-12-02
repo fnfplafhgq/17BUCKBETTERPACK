@@ -1,0 +1,8 @@
+Value 1: defaultZoom
+Value 2: Duración,ease
+
+Ejemplo:
+Value 1: 0.5
+Value 2: 1,circOut
+
+El ease es opcional, por defecto es (linear)

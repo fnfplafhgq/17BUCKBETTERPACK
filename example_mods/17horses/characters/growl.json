@@ -1,0 +1,87 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [0, 0],
+			"anim": "idle",
+			"fps": 24,
+			"name": "growl idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [130, -11],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "growl left0",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [57, -108],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "growl down0",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [33, -4],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "growl right0",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-30, 138],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "growl up0",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-41, 131],
+			"anim": "singUPmiss",
+			"fps": 24,
+			"name": "growl up miss",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [127, 25],
+			"anim": "singLEFTmiss",
+			"fps": 24,
+			"name": "growl left miss",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [24, 16],
+			"anim": "singRIGHTmiss",
+			"fps": 24,
+			"name": "growl right miss",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [67, 45],
+			"anim": "singDOWNmiss",
+			"fps": 24,
+			"name": "growl down miss",
+			"indices": []
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/gowl",
+	"position": [80, 80],
+	"healthicon": "growl",
+	"flip_x": true,
+	"healthbar_colors": [102, 153, 102],
+	"camera_position": [160, 30],
+	"sing_duration": 6.1,
+	"scale": 1,
+	"_editor_isPlayer": true
+}

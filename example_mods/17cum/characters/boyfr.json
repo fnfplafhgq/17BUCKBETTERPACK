@@ -1,0 +1,55 @@
+{
+	"animations": [
+		{
+			"offsets": [-30, -31],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "boy idle"
+		},
+		{
+			"offsets": [-54, -24],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "boy right"
+		},
+		{
+			"offsets": [-12, -19],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "boy left"
+		},
+		{
+			"offsets": [-61, -1],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "boy up"
+		},
+		{
+			"offsets": [-50, -54],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "boy down"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/boy_5_rubles",
+	"position": [240, 330],
+	"healthicon": "boyf",
+	"flip_x": true,
+	"healthbar_colors": [75, 147, 178],
+	"camera_position": [-10, 30],
+	"sing_duration": 6.1,
+	"scale": 1.2,
+	"_editor_isPlayer": true
+}

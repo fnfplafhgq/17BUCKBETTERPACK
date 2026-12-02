@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<TextureAtlas imagePath="mimiColorized.png">
+	
+	<SubTexture name="idle0000" x="0" y="0" width="485" height="450"/>
+	<SubTexture name="idle0001" x="487" y="0" width="485" height="450"/>
+	
+	<SubTexture name="singLEFT0000" x="1948" y="0" width="485" height="450"/>
+	<SubTexture name="singLEFT0001" x="2435" y="0" width="485" height="450"/>
+	
+	<SubTexture name="singDOWN0000" x="974" y="0" width="485" height="450"/>
+	<SubTexture name="singDOWN0001" x="1461" y="0" width="485" height="450"/>
+	
+	<SubTexture name="singUP0000" x="3896" y="0" width="485" height="450"/>
+	<SubTexture name="singUP0001" x="4383" y="0" width="485" height="450"/>
+	
+	<SubTexture name="singRIGHT0000" x="2922" y="0" width="485" height="450"/>
+	<SubTexture name="singRIGHT0001" x="3409" y="0" width="485" height="450"/>
+	
+</TextureAtlas>

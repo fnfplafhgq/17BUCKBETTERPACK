@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="cup-heed.png">
+<SubTexture name="cup-heed Down0000" x="1842" y="607" width="356" height="605" frameX="-100" frameY="-49" frameWidth="513" frameHeight="655" />
+<SubTexture name="cup-heed Down0001" x="1842" y="607" width="356" height="605" frameX="-100" frameY="-49" frameWidth="513" frameHeight="655" />
+<SubTexture name="cup-heed Down0002" x="1407" y="607" width="350" height="605" frameX="-103" frameY="-49" frameWidth="513" frameHeight="655" />
+<SubTexture name="cup-heed Down0003" x="1407" y="607" width="350" height="605" frameX="-103" frameY="-49" frameWidth="513" frameHeight="655" />
+<SubTexture name="cup-heed Down0004" x="1407" y="607" width="350" height="605" frameX="-103" frameY="-49" frameWidth="513" frameHeight="655" />
+<SubTexture name="cup-heed Down0005" x="1407" y="607" width="350" height="605" frameX="-103" frameY="-49" frameWidth="513" frameHeight="655" />
+<SubTexture name="cup-heed Down0006" x="1407" y="607" width="350" height="605" frameX="-103" frameY="-49" frameWidth="513" frameHeight="655" />
+<SubTexture name="cup-heed Down0007" x="1407" y="607" width="350" height="605" frameX="-103" frameY="-49" frameWidth="513" frameHeight="655" />
+<SubTexture name="cup-heed Down0008" x="1407" y="607" width="350" height="605" frameX="-103" frameY="-49" frameWidth="513" frameHeight="655" />
+<SubTexture name="cup-heed Down0009" x="1407" y="607" width="350" height="605" frameX="-103" frameY="-49" frameWidth="513" frameHeight="655" />
+<SubTexture name="cup-heed Down0010" x="1407" y="607" width="350" height="605" frameX="-103" frameY="-49" frameWidth="513" frameHeight="655" />
+<SubTexture name="cup-heed Down0011" x="1407" y="607" width="350" height="605" frameX="-103" frameY="-49" frameWidth="513" frameHeight="655" />
+<SubTexture name="cup-heed Down0012" x="1407" y="607" width="350" height="605" frameX="-103" frameY="-49" frameWidth="513" frameHeight="655" />
+<SubTexture name="idle0000" x="0" y="650" width="350" height="646" frameX="-100" frameY="-8" frameWidth="513" frameHeight="655" />
+<SubTexture name="idle0001" x="0" y="650" width="350" height="646" frameX="-100" frameY="-8" frameWidth="513" frameHeight="655" />
+<SubTexture name="idle0002" x="1058" y="0" width="349" height="648" frameX="-99" frameY="-6" frameWidth="513" frameHeight="655" />
+<SubTexture name="idle0003" x="1058" y="0" width="349" height="648" frameX="-99" frameY="-6" frameWidth="513" frameHeight="655" />
+<SubTexture name="idle0004" x="708" y="0" width="350" height="649" frameX="-96" frameY="-5" frameWidth="513" frameHeight="655" />
+<SubTexture name="idle0005" x="708" y="0" width="350" height="649" frameX="-96" frameY="-5" frameWidth="513" frameHeight="655" />
+<SubTexture name="idle0006" x="0" y="0" width="352" height="650" frameX="-92" frameY="-4" frameWidth="513" frameHeight="655" />
+<SubTexture name="idle0007" x="0" y="0" width="352" height="650" frameX="-92" frameY="-4" frameWidth="513" frameHeight="655" />
+<SubTexture name="idle0008" x="352" y="0" width="356" height="650" frameX="-88" frameY="-4" frameWidth="513" frameHeight="655" />
+<SubTexture name="idle0009" x="352" y="0" width="356" height="650" frameX="-88" frameY="-4" frameWidth="513" frameHeight="655" />
+<SubTexture name="idle0010" x="352" y="0" width="356" height="650" frameX="-88" frameY="-4" frameWidth="513" frameHeight="655" />
+<SubTexture name="idle0011" x="352" y="0" width="356" height="650" frameX="-88" frameY="-4" frameWidth="513" frameHeight="655" />
+<SubTexture name="idle0012" x="352" y="0" width="356" height="650" frameX="-88" frameY="-4" frameWidth="513" frameHeight="655" />
+<SubTexture name="cup-heed Left0000" x="350" y="650" width="407" height="626" frameX="-33" frameY="-28" frameWidth="513" frameHeight="655" />
+<SubTexture name="cup-heed Left0001" x="350" y="650" width="407" height="626" frameX="-33" frameY="-28" frameWidth="513" frameHeight="655" />
+<SubTexture name="cup-heed Left0002" x="757" y="650" width="414" height="616" frameX="-26" frameY="-38" frameWidth="513" frameHeight="655" />
+<SubTexture name="cup-heed Left0003" x="757" y="650" width="414" height="616" frameX="-26" frameY="-38" frameWidth="513" frameHeight="655" />
+<SubTexture name="cup-heed Left0004" x="757" y="650" width="414" height="616" frameX="-26" frameY="-38" frameWidth="513" frameHeight="655" />
+<SubTexture name="cup-heed Left0005" x="757" y="650" width="414" height="616" frameX="-26" frameY="-38" frameWidth="513" frameHeight="655" />
+<SubTexture name="cup-heed Left0006" x="757" y="650" width="414" height="616" frameX="-26" frameY="-38" frameWidth="513" frameHeight="655" />
+<SubTexture name="cup-heed Left0007" x="757" y="650" width="414" height="616" frameX="-26" frameY="-38" frameWidth="513" frameHeight="655" />
+<SubTexture name="cup-heed Left0008" x="757" y="650" width="414" height="616" frameX="-26" frameY="-38" frameWidth="513" frameHeight="655" />
+<SubTexture name="cup-heed Left0009" x="757" y="650" width="414" height="616" frameX="-26" frameY="-38" frameWidth="513" frameHeight="655" />
+<SubTexture name="cup-heed Left0010" x="757" y="650" width="414" height="616" frameX="-26" frameY="-38" frameWidth="513" frameHeight="655" />
+<SubTexture name="cup-heed Right0000" x="385" y="1296" width="400" height="569" frameX="-113" frameY="-85" frameWidth="513" frameHeight="655" />
+<SubTexture name="cup-heed Right0001" x="385" y="1296" width="400" height="569" frameX="-113" frameY="-85" frameWidth="513" frameHeight="655" />
+<SubTexture name="cup-heed Right0002" x="0" y="1296" width="385" height="574" frameX="-106" frameY="-80" frameWidth="513" frameHeight="655" />
+<SubTexture name="cup-heed Right0003" x="0" y="1296" width="385" height="574" frameX="-106" frameY="-80" frameWidth="513" frameHeight="655" />
+<SubTexture name="cup-heed Right0004" x="0" y="1296" width="385" height="574" frameX="-106" frameY="-80" frameWidth="513" frameHeight="655" />
+<SubTexture name="cup-heed Right0005" x="0" y="1296" width="385" height="574" frameX="-106" frameY="-80" frameWidth="513" frameHeight="655" />
+<SubTexture name="cup-heed Right0006" x="0" y="1296" width="385" height="574" frameX="-106" frameY="-80" frameWidth="513" frameHeight="655" />
+<SubTexture name="cup-heed Right0007" x="0" y="1296" width="385" height="574" frameX="-106" frameY="-80" frameWidth="513" frameHeight="655" />
+<SubTexture name="cup-heed Right0008" x="0" y="1296" width="385" height="574" frameX="-106" frameY="-80" frameWidth="513" frameHeight="655" />
+<SubTexture name="cup-heed Right0009" x="0" y="1296" width="385" height="574" frameX="-106" frameY="-80" frameWidth="513" frameHeight="655" />
+<SubTexture name="cup-heed Right0010" x="0" y="1296" width="385" height="574" frameX="-106" frameY="-80" frameWidth="513" frameHeight="655" />
+<SubTexture name="cup-heed Right0011" x="0" y="1296" width="385" height="574" frameX="-106" frameY="-80" frameWidth="513" frameHeight="655" />
+<SubTexture name="cup-heed Up0000" x="1407" y="0" width="435" height="607" frameX="-5" frameY="-44" frameWidth="513" frameHeight="655" />
+<SubTexture name="cup-heed Up0001" x="1407" y="0" width="435" height="607" frameX="-5" frameY="-44" frameWidth="513" frameHeight="655" />
+<SubTexture name="cup-heed Up0002" x="1842" y="0" width="442" height="607" frameX="-5" frameY="-44" frameWidth="513" frameHeight="655" />
+<SubTexture name="cup-heed Up0003" x="1842" y="0" width="442" height="607" frameX="-5" frameY="-44" frameWidth="513" frameHeight="655" />
+<SubTexture name="cup-heed Up0004" x="1842" y="0" width="442" height="607" frameX="-5" frameY="-44" frameWidth="513" frameHeight="655" />
+<SubTexture name="cup-heed Up0005" x="1842" y="0" width="442" height="607" frameX="-5" frameY="-44" frameWidth="513" frameHeight="655" />
+<SubTexture name="cup-heed Up0006" x="1842" y="0" width="442" height="607" frameX="-5" frameY="-44" frameWidth="513" frameHeight="655" />
+<SubTexture name="cup-heed Up0007" x="1842" y="0" width="442" height="607" frameX="-5" frameY="-44" frameWidth="513" frameHeight="655" />
+<SubTexture name="cup-heed Up0008" x="1842" y="0" width="442" height="607" frameX="-5" frameY="-44" frameWidth="513" frameHeight="655" />
+<SubTexture name="cup-heed Up0009" x="1842" y="0" width="442" height="607" frameX="-5" frameY="-44" frameWidth="513" frameHeight="655" />
+<SubTexture name="cup-heed Up0010" x="1842" y="0" width="442" height="607" frameX="-5" frameY="-44" frameWidth="513" frameHeight="655" />
+<SubTexture name="cup-heed Up0011" x="1842" y="0" width="442" height="607" frameX="-5" frameY="-44" frameWidth="513" frameHeight="655" />
+</TextureAtlas>

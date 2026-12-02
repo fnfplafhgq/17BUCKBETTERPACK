@@ -1,0 +1,100 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				30,
+				14
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "left"
+		},
+		{
+			"offsets": [
+				-23,
+				27
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "right"
+		},
+		{
+			"offsets": [
+				23,
+				52
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "up"
+		},
+		{
+			"offsets": [
+				-34,
+				-45
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "down"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				1,
+				24
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "idle",
+			"indices": []
+		},
+		{
+			"offsets": [
+				14,
+				64
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "hey",
+			"loop": false,
+			"name": "HEY!clabab"
+		},
+		{
+			"offsets": [
+				1,
+				25
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "animwomp",
+			"loop": false,
+			"name": "boowompclaba"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/sosklabab/soskabab",
+	"position": [
+		20,
+		250
+	],
+	"healthicon": "face",
+	"flip_x": false,
+	"healthbar_colors": [
+		161,
+		161,
+		161
+	],
+	"camera_position": [
+		10,
+		-80
+	],
+	"sing_duration": 6.1,
+	"scale": 1.2
+}

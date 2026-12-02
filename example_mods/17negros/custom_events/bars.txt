@@ -1,0 +1,8 @@
+cinematic bars event
+
+v1: enabled (bool), duration (number)
+v2: flash effect (bool)
+
+example of usage:
+Value 1: true,1.5
+Value 2: false

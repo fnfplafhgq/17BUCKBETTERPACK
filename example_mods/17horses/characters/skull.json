@@ -1,0 +1,80 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				70,
+				90
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "idle",
+			"loop": false,
+			"name": "skull kid idle"
+		},
+		{
+			"offsets": [
+				136,
+				79
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWN",
+			"loop": false,
+			"name": "skull kid down"
+		},
+		{
+			"offsets": [
+				236,
+				91
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "skull kid left"
+		},
+		{
+			"offsets": [
+				331,
+				356
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUP",
+			"loop": false,
+			"name": "skull kid up"
+		},
+		{
+			"offsets": [
+				234,
+				76
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "skull kid right"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/skul",
+	"position": [
+		20,
+		-10
+	],
+	"healthicon": "skullkid",
+	"flip_x": false,
+	"healthbar_colors": [
+		229,
+		229,
+		229
+	],
+	"camera_position": [
+		-170,
+		-270
+	],
+	"sing_duration": 6.1,
+	"scale": 1,
+	"_editor_isPlayer": false
+}

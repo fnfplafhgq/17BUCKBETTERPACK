@@ -5,15 +5,13 @@ import backend.StageData;
 
 class OptionsState extends MusicBeatState
 {
+	// Better17BucksPack: "Note Colors", "Visuals" and "Language" are hidden on purpose.
 	var options:Array<String> = [
-		'Note Colors',
 		'Controls',
 		'Adjust Delay and Combo',
 		'Graphics',
-		'Visuals',
-		'Gameplay'
-		#if TRANSLATIONS_ALLOWED , 'Language' #end
-		,'Mobile Options'
+		'Gameplay',
+		'Mobile Options'
 	];
 	private var grpOptions:FlxTypedGroup<Alphabet>;
 	private static var curSelected:Int = 0;
@@ -27,22 +25,16 @@ class OptionsState extends MusicBeatState
 		}
 		switch(label)
 		{
-			case 'Note Colors':
-				openSubState(new options.NotesColorSubState());
 			case 'Controls':
 				openSubState(new options.ControlsSubState());
 			case 'Graphics':
 				openSubState(new options.GraphicsSettingsSubState());
-			case 'Visuals':
-				openSubState(new options.VisualsSettingsSubState());
 			case 'Gameplay':
 				openSubState(new options.GameplaySettingsSubState());
 			case 'Adjust Delay and Combo':
 				MusicBeatState.switchState(new options.NoteOffsetState());
 			case 'Mobile Options':
 				openSubState(new mobile.options.MobileOptionsSubState());
-			case 'Language':
-				openSubState(new options.LanguageSubState());
 		}
 	}
 
@@ -54,6 +46,9 @@ class OptionsState extends MusicBeatState
 		#if DISCORD_ALLOWED
 		DiscordClient.changePresence("Options Menu", null);
 		#end
+
+		// the list used to be longer, never keep an index that doesn't exist anymore
+		if (curSelected >= options.length) curSelected = 0;
 
 		var bg:FlxSprite = new FlxSprite().loadGraphic(Paths.image('menuDesat'));
 		bg.antialiasing = ClientPrefs.data.antialiasing;

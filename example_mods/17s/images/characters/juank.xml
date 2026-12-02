@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="juankk.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="idle0000" x="0" y="881" width="1125" height="637" rotated="true" frameX="-80" frameY="-58" frameWidth="1329" frameHeight="1192"/>
+	<SubTexture name="idle0001" x="2141" y="631" width="1123" height="636" rotated="true" frameX="-81" frameY="-61" frameWidth="1329" frameHeight="1192"/>
+	<SubTexture name="idle0002" x="630" y="1518" width="630" height="1127" frameX="-83" frameY="-56" frameWidth="1329" frameHeight="1192"/>
+	<SubTexture name="idle0003" x="2141" y="0" width="1135" height="631" rotated="true" frameX="-82" frameY="-48" frameWidth="1329" frameHeight="1192"/>
+	<SubTexture name="idle0004" x="0" y="1518" width="630" height="1135" frameX="-83" frameY="-48" frameWidth="1329" frameHeight="1192"/>
+	<SubTexture name="UH0000" x="3900" y="2186" width="630" height="898" frameX="2" frameY="2" frameWidth="626" frameHeight="894"/>
+	<SubTexture name="idle0005" x="0" y="1518" width="630" height="1135" frameX="-83" frameY="-48" frameWidth="1329" frameHeight="1192"/>
+	<SubTexture name="down0000" x="1353" y="2653" width="678" height="873" frameX="-179" frameY="-307" frameWidth="1479" frameHeight="1192"/>
+	<SubTexture name="down0001" x="680" y="2653" width="673" height="891" frameX="-185" frameY="-287" frameWidth="1479" frameHeight="1192"/>
+	<SubTexture name="laugh0000" x="3276" y="0" width="624" height="1116" frameX="-165" frameY="-67" frameWidth="1479" frameHeight="1192"/>
+	<SubTexture name="laugh0001" x="3276" y="0" width="624" height="1116" frameX="-165" frameY="-67" frameWidth="1479" frameHeight="1192"/>
+	<SubTexture name="UH0001" x="0" y="3653" width="635" height="885" frameX="2" frameY="-8" frameWidth="631" frameHeight="881"/>
+	<SubTexture name="laugh0002" x="1260" y="1518" width="1121" height="623" rotated="true" frameX="-165" frameY="-62" frameWidth="1479" frameHeight="1192"/>
+	<SubTexture name="laugh0003" x="3276" y="0" width="624" height="1116" frameX="-165" frameY="-67" frameWidth="1479" frameHeight="1192"/>
+	<SubTexture name="laugh0004" x="1260" y="1518" width="1121" height="623" rotated="true" frameX="-165" frameY="-62" frameWidth="1479" frameHeight="1192"/>
+	<SubTexture name="laugh0005" x="3276" y="0" width="624" height="1116" frameX="-165" frameY="-67" frameWidth="1479" frameHeight="1192"/>
+	<SubTexture name="laugh0006" x="1260" y="1518" width="1121" height="623" rotated="true" frameX="-165" frameY="-62" frameWidth="1479" frameHeight="1192"/>
+	<SubTexture name="laugh0007" x="3276" y="0" width="624" height="1116" frameX="-165" frameY="-67" frameWidth="1479" frameHeight="1192"/>
+	<SubTexture name="laugh0008" x="1260" y="1518" width="1121" height="623" rotated="true" frameX="-165" frameY="-62" frameWidth="1479" frameHeight="1192"/>
+	<SubTexture name="left0000" x="1076" y="0" width="1065" height="876" rotated="true" frameX="-35" frameY="-123" frameWidth="1479" frameHeight="1192"/>
+	<SubTexture name="left0001" x="0" y="0" width="1076" height="881" rotated="true" frameX="-40" frameY="-113" frameWidth="1479" frameHeight="1192"/>
+	<SubTexture name="right0000" x="0" y="2653" width="680" height="1000" frameX="-263" frameY="-187" frameWidth="1479" frameHeight="1192"/>
+	<SubTexture name="right0001" x="3900" y="0" width="670" height="1005" frameX="-265" frameY="-180" frameWidth="1479" frameHeight="1192"/>
+	<SubTexture name="up0000" x="3900" y="1005" width="560" height="1181" frameX="-220" frameY="-5" frameWidth="1479" frameHeight="1192"/>
+	<SubTexture name="up0001" x="3276" y="1116" width="573" height="1177" frameX="-216" frameY="-11" frameWidth="1479" frameHeight="1192"/>
+</TextureAtlas>

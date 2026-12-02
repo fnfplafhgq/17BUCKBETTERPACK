@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="tankman.png" width="4094" height="3855">
+	<SubTexture name="down0000" x="3086" y="2529" width="1007" height="944" frameX="-688" frameY="-634" frameWidth="1990" frameHeight="1582"/>
+	<SubTexture name="down0001" x="1" y="2893" width="977" height="961" frameX="-696" frameY="-615" frameWidth="1990" frameHeight="1582"/>
+	<SubTexture name="idle0000" x="2886" y="1" width="853" height="1261" frameX="-668" frameY="-302" frameWidth="1990" frameHeight="1580"/>
+	<SubTexture name="idle0001" x="3266" y="1263" width="825" height="1258" frameX="-689" frameY="-304" frameWidth="1990" frameHeight="1580"/>
+	<SubTexture name="idle0002" x="2437" y="1265" width="828" height="1263" frameX="-682" frameY="-299" frameWidth="1990" frameHeight="1580"/>
+	<SubTexture name="idle0003" x="1604" y="1288" width="832" height="1272" frameX="-678" frameY="-290" frameWidth="1990" frameHeight="1580"/>
+	<SubTexture name="idle0004" x="772" y="1288" width="831" height="1274" frameX="-678" frameY="-288" frameWidth="1990" frameHeight="1580"/>
+	<SubTexture name="idle0005" x="772" y="1288" width="831" height="1274" frameX="-678" frameY="-288" frameWidth="1990" frameHeight="1580"/>
+	<SubTexture name="left0000" x="979" y="2563" width="994" height="1272" frameX="-480" frameY="-294" frameWidth="1990" frameHeight="1580"/>
+	<SubTexture name="left0001" x="749" y="1" width="1029" height="1286" frameX="-478" frameY="-280" frameWidth="1990" frameHeight="1580"/>
+	<SubTexture name="right0000" x="1974" y="2561" width="1111" height="1244" frameX="-724" frameY="-329" frameWidth="1990" frameHeight="1580"/>
+	<SubTexture name="right0001" x="1779" y="1" width="1106" height="1263" frameX="-725" frameY="-310" frameWidth="1990" frameHeight="1580"/>
+	<SubTexture name="up0000" x="1" y="1" width="747" height="1454" frameX="-711" frameY="-108" frameWidth="1990" frameHeight="1580"/>
+	<SubTexture name="up0001" x="1" y="1456" width="770" height="1436" frameX="-698" frameY="-126" frameWidth="1990" frameHeight="1580"/>
+</TextureAtlas>

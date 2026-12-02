@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="thunder.png">
+	<!-- Created with Adobe Animate version 24.0.3.19 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="thunder0000" x="0" y="0" width="736" height="768" frameX="-4" frameY="-4" frameWidth="740" frameHeight="772"/>
+	<SubTexture name="thunder0001" x="736" y="0" width="736" height="767" frameX="-2" frameY="-3" frameWidth="740" frameHeight="772"/>
+	<SubTexture name="thunder0002" x="0" y="768" width="738" height="766" frameX="0" frameY="-4" frameWidth="740" frameHeight="772"/>
+	<SubTexture name="thunder0003" x="738" y="768" width="730" height="771" frameX="-6" frameY="0" frameWidth="740" frameHeight="772"/>
+</TextureAtlas>

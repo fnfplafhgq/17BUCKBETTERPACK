@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="arm4gedon.png" width="3315" height="3406">
+	<SubTexture name="down0000" x="1383" y="1151" width="707" height="1050" frameX="-28" frameY="-37" frameWidth="748" frameHeight="1109"/>
+	<SubTexture name="down0001" x="653" y="2291" width="671" height="1046" frameX="-46" frameY="-34" frameWidth="748" frameHeight="1109"/>
+	<SubTexture name="idle0000" x="2034" y="2273" width="647" height="1119" frameX="-42" frameY="-72" frameWidth="710" frameHeight="1219"/>
+	<SubTexture name="idle0001" x="1383" y="2202" width="650" height="1120" frameX="-42" frameY="-71" frameWidth="710" frameHeight="1219"/>
+	<SubTexture name="idle0002" x="1" y="2281" width="651" height="1124" frameX="-38" frameY="-67" frameWidth="710" frameHeight="1219"/>
+	<SubTexture name="idle0003" x="2091" y="1140" width="651" height="1132" frameX="-36" frameY="-59" frameWidth="710" frameHeight="1219"/>
+	<SubTexture name="idle0004" x="2035" y="1" width="651" height="1138" frameX="-36" frameY="-53" frameWidth="710" frameHeight="1219"/>
+	<SubTexture name="idle0005" x="1384" y="1" width="650" height="1141" frameX="-36" frameY="-50" frameWidth="710" frameHeight="1219"/>
+	<SubTexture name="idle0006" x="1384" y="1" width="650" height="1141" frameX="-36" frameY="-50" frameWidth="710" frameHeight="1219"/>
+	<SubTexture name="idle0007" x="1384" y="1" width="650" height="1141" frameX="-36" frameY="-50" frameWidth="710" frameHeight="1219"/>
+	<SubTexture name="left0000" x="1" y="1153" width="664" height="1127" frameX="-58" frameY="-69" frameWidth="754" frameHeight="1219"/>
+	<SubTexture name="left0001" x="694" y="1151" width="688" height="1139" frameX="-38" frameY="-57" frameWidth="754" frameHeight="1219"/>
+	<SubTexture name="right0000" x="1" y="1" width="692" height="1151" frameX="-22" frameY="-67" frameWidth="722" frameHeight="1243"/>
+	<SubTexture name="right0001" x="694" y="1" width="689" height="1149" frameX="-12" frameY="-69" frameWidth="722" frameHeight="1243"/>
+	<SubTexture name="up0000" x="2743" y="1190" width="560" height="1208" frameX="-28" frameY="-15" frameWidth="614" frameHeight="1244"/>
+	<SubTexture name="up0001" x="2743" y="1" width="571" height="1188" frameX="-15" frameY="-34" frameWidth="614" frameHeight="1244"/>
+</TextureAtlas>

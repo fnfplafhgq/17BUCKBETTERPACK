@@ -35,6 +35,11 @@ import lime.system.ThreadPool;
 /**
  * ...
  * @author: Karim Akra
+ *
+ * Better17BucksPack fixes (needed now that the whole mod pack is embedded in the app):
+ *  - text files of mods/ (lua, json, xml, hx...) are copied to the same place as the other mod files on Android
+ *    (they used to end up in the wrong folder, so the mod scripts/charts/spritesheets were "missing");
+ *  - checkExistingFiles() is a single pass (it was quadratic: with ~1600 mod files it froze the app on every launch).
  */
 class CopyState extends MusicBeatState
 {
@@ -136,11 +141,25 @@ class CopyState extends MusicBeatState
 		super.update(elapsed);
 	}
 
+	/**
+	 * Where a bundled file has to live on the device.
+	 * Files of mods/ go to the external storage on Android (that is where Paths.mods() reads them from).
+	 */
+	public static function getDestination(file:String):String
+	{
+		#if android
+		if (file.startsWith('mods/'))
+			return StorageUtil.getExternalStorageDirectory() + file;
+		#end
+		return file;
+	}
+
 	public function copyAsset(file:String)
 	{
-		if (!FileSystem.exists(file))
+		var destination:String = getDestination(file);
+		if (!FileSystem.exists(destination))
 		{
-			var directory = Path.directory(file);
+			var directory = Path.directory(destination);
 			if (!FileSystem.exists(directory))
 				FileSystem.createDirectory(directory);
 			try
@@ -150,16 +169,7 @@ class CopyState extends MusicBeatState
 					if (textFilesExtensions.contains(Path.extension(file)))
 						createContentFromInternal(file);
 					else
-					{
-						var path:String = '';
-						#if android
-						if (file.startsWith('mods/'))
-							path = StorageUtil.getExternalStorageDirectory() + file;
-						else
-						#end
-							path = file;
-						File.saveBytes(path, getFileBytes(getFile(file)));
-					}		
+						File.saveBytes(destination, getFileBytes(getFile(file)));
 				}
 				else
 				{
@@ -177,12 +187,9 @@ class CopyState extends MusicBeatState
 
 	public function createContentFromInternal(file:String)
 	{
-		var fileName = Path.withoutDirectory(file);
-		var directory = Path.directory(file);
-		#if android
-		if (fileName.startsWith('mods/'))
-			directory = StorageUtil.getExternalStorageDirectory() + directory;
-		#end
+		var destination:String = getDestination(file);
+		var fileName = Path.withoutDirectory(destination);
+		var directory = Path.directory(destination);
 		try
 		{
 			var fileData:String = OpenFLAssets.getText(getFile(file));
@@ -227,40 +234,44 @@ class CopyState extends MusicBeatState
 
 	public static function checkExistingFiles():Bool
 	{
-		locatedFiles = OpenFLAssets.list();
+		var everything:Array<String> = OpenFLAssets.list();
 
-		// removes unwanted assets
-		var assets = locatedFiles.filter(folder -> folder.startsWith('assets/'));
-		var mods = locatedFiles.filter(folder -> folder.startsWith('mods/'));
-		locatedFiles = assets.concat(mods);
-		locatedFiles = locatedFiles.filter(file -> !FileSystem.exists(file));
-		#if android
-		for (file in locatedFiles)
-			if (file.startsWith('mods/'))
-				locatedFiles = locatedFiles.filter(file -> !FileSystem.exists(StorageUtil.getExternalStorageDirectory() + file));
-		#end
+		// keeps only the files that matter and that are not on the device yet (one pass)
+		var missing:Array<String> = [];
+		for (file in everything)
+		{
+			if (!file.startsWith('assets/') && !file.startsWith('mods/'))
+				continue;
 
-		var filesToRemove:Array<String> = [];
+			if (!FileSystem.exists(getDestination(file)))
+				missing.push(file);
+		}
+		locatedFiles = missing;
+
+		var filesToRemove:Map<String, Bool> = new Map();
 
 		for (file in locatedFiles)
 		{
-			if (filesToRemove.contains(file))
-				continue;
-
-			if(file.endsWith(IGNORE_FOLDER_FILE_NAME) && !directoriesToIgnore.contains(Path.directory(file)))
+			if (file.endsWith(IGNORE_FOLDER_FILE_NAME) && !directoriesToIgnore.contains(Path.directory(file)))
 				directoriesToIgnore.push(Path.directory(file));
+		}
 
-			if (directoriesToIgnore.length > 0)
+		if (directoriesToIgnore.length > 0)
+		{
+			for (file in locatedFiles)
 			{
 				for (directory in directoriesToIgnore)
 				{
 					if (file.startsWith(directory))
-						filesToRemove.push(file);
+					{
+						filesToRemove.set(file, true);
+						break;
+					}
 				}
 			}
-		}
 
-		locatedFiles = locatedFiles.filter(file -> !filesToRemove.contains(file));
+			locatedFiles = locatedFiles.filter(file -> !filesToRemove.exists(file));
+		}
 
 		maxLoopTimes = locatedFiles.length;
 

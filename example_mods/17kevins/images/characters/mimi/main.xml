@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<TextureAtlas imagePath="main.png">
+	
+	<SubTexture name="idle0000" x="0" y="2571" width="545" height="849" frameX="0" frameY="-18" frameWidth="549" frameHeight="870"/>
+	<SubTexture name="idle0001" x="1856" y="1788" width="544" height="847" frameX="-5" frameY="-21" frameWidth="549" frameHeight="870"/>
+	<SubTexture name="idle0002" x="2238" y="0" width="515" height="854" frameX="-6" frameY="-15" frameWidth="549" frameHeight="870"/>
+	<SubTexture name="idle0003" x="1630" y="2640" width="511" height="863" frameX="-7" frameY="-6" frameWidth="549" frameHeight="870"/>
+	<SubTexture name="idle0004" x="1115" y="2572" width="510" height="869" frameX="-7" frameY="0" frameWidth="549" frameHeight="870"/>
+	
+	<SubTexture name="singLEFT0000" x="1607" y="0" width="626" height="859" frameX="0" frameY="-14" frameWidth="641" frameHeight="878"/>
+	<SubTexture name="singLEFT0001" x="1607" y="864" width="607" height="878" frameX="-34" frameY="0" frameWidth="641" frameHeight="878"/>
+	<SubTexture name="singLEFT0002" x="0" y="863" width="607" height="878" frameX="-34" frameY="0" frameWidth="641" frameHeight="878"/>
+	
+	<SubTexture name="singDOWN0000" x="612" y="1706" width="639" height="816" frameX="0" frameY="0" frameWidth="639" frameHeight="820"/>
+	<SubTexture name="singDOWN0001" x="0" y="1746" width="595" height="820" frameX="-18" frameY="0" frameWidth="639" frameHeight="820"/>
+	<SubTexture name="singDOWN0002" x="1256" y="1747" width="595" height="820" frameX="-18" frameY="0" frameWidth="639" frameHeight="820"/>
+	
+	<SubTexture name="singUP0000" x="2405" y="1788" width="479" height="953" frameX="-29" frameY="0" frameWidth="511" frameHeight="953"/>
+	<SubTexture name="singUP0001" x="2219" y="864" width="510" height="919" frameX="-1" frameY="-28" frameWidth="511" frameHeight="953"/>
+	<SubTexture name="singUP0002" x="600" y="2527" width="510" height="919" frameX="-1" frameY="-28" frameWidth="511" frameHeight="953"/>
+	
+	<SubTexture name="singRIGHT0000" x="0" y="0" width="795" height="858" frameX="-7" frameY="-1" frameWidth="802" frameHeight="862"/>
+	<SubTexture name="singRIGHT0001" x="800" y="0" width="802" height="848" frameX="0" frameY="-14" frameWidth="802" frameHeight="862"/>
+	<SubTexture name="singRIGHT0002" x="800" y="853" width="802" height="848" frameX="0" frameY="-14" frameWidth="802" frameHeight="862"/>
+	
+</TextureAtlas>

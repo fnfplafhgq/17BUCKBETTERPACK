@@ -1,0 +1,76 @@
+{
+	"song": {
+		"events": [
+			[
+				63157.8947368421,
+				[
+					[
+						"Change Character",
+						"dad",
+						"smily_phase3"
+					],
+					[
+						"Change Character",
+						"bf",
+						"kboyf_phase3"
+					],
+					[
+						"rotateshit",
+						"on",
+						"200"
+					]
+				]
+			],
+			[
+				85736.8421052631,
+				[
+					[
+						"Change Character",
+						"bf",
+						"kboyf_phase4"
+					],
+					[
+						"Change Character",
+						"dad",
+						"smily_phase4"
+					],
+					[
+						"rotateshit",
+						"",
+						""
+					]
+				]
+			],
+			[
+				106105.263157895,
+				[
+					[
+						"Change Character",
+						"dad",
+						"smily_phase2"
+					],
+					[
+						"Change Character",
+						"bf",
+						"kboyf_big"
+					]
+				]
+			],
+			[
+				126315.789473684,
+				[
+					[
+						"Change Character",
+						"dad",
+						"smily_phase1"
+					],
+					[
+						"Change Character",
+						"bf",
+						"kboyf_front"
+					]
+				]
+			]
+		]
+	}
+}

@@ -1,0 +1,91 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				141,
+				-142
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "Left",
+			"indices": []
+		},
+		{
+			"offsets": [
+				-27,
+				-137
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "idle",
+			"loop": false,
+			"name": "49530"
+		},
+		{
+			"offsets": [
+				10,
+				-220
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWN",
+			"loop": false,
+			"name": "f0"
+		},
+		{
+			"offsets": [
+				-64,
+				-107
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "sprite"
+		},
+		{
+			"offsets": [
+				-13,
+				-76
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUP",
+			"loop": false,
+			"name": "MARIOMAMAMIA"
+		},
+		{
+			"offsets": [
+				138,
+				-61
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "muerte",
+			"loop": false,
+			"name": "l  in"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/donalgo",
+	"position": [
+		-50,
+		-60
+	],
+	"healthicon": "donpato",
+	"flip_x": false,
+	"healthbar_colors": [
+		105,
+		236,
+		117
+	],
+	"camera_position": [
+		-20,
+		290
+	],
+	"sing_duration": 6.1,
+	"scale": 1,
+	"_editor_isPlayer": false
+}

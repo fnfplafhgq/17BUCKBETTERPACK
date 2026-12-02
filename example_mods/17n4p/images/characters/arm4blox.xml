@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="arm4blox.png">
+<SubTexture name="down0000" x="0" y="0" width="291" height="224" frameX="-154" frameY="-203" frameWidth="640" frameHeight="480" />
+<SubTexture name="down0001" x="291" y="0" width="280" height="229" frameX="-156" frameY="-196" frameWidth="640" frameHeight="480" />
+<SubTexture name="idle0000" x="571" y="0" width="239" height="316" frameX="-182" frameY="-106" frameWidth="640" frameHeight="480" />
+<SubTexture name="idle0001" x="0" y="316" width="233" height="319" frameX="-184" frameY="-103" frameWidth="640" frameHeight="480" />
+<SubTexture name="idle0002" x="233" y="316" width="233" height="320" frameX="-183" frameY="-102" frameWidth="640" frameHeight="480" />
+<SubTexture name="idle0003" x="466" y="316" width="234" height="321" frameX="-183" frameY="-101" frameWidth="640" frameHeight="480" />
+<SubTexture name="idle0004" x="466" y="316" width="234" height="321" frameX="-183" frameY="-101" frameWidth="640" frameHeight="480" />
+<SubTexture name="idle0005" x="0" y="637" width="234" height="321" frameX="-183" frameY="-101" frameWidth="640" frameHeight="480" />
+<SubTexture name="left0000" x="234" y="637" width="249" height="305" frameX="-161" frameY="-115" frameWidth="640" frameHeight="480" />
+<SubTexture name="left0001" x="483" y="637" width="242" height="306" frameX="-168" frameY="-114" frameWidth="640" frameHeight="480" />
+<SubTexture name="right0000" x="0" y="958" width="289" height="308" frameX="-242" frameY="-110" frameWidth="640" frameHeight="480" />
+<SubTexture name="right0001" x="289" y="958" width="274" height="312" frameX="-238" frameY="-105" frameWidth="640" frameHeight="480" />
+<SubTexture name="up0000" x="563" y="958" width="217" height="324" frameX="-184" frameY="-91" frameWidth="640" frameHeight="480" />
+<SubTexture name="up0001" x="0" y="1282" width="225" height="321" frameX="-179" frameY="-93" frameWidth="640" frameHeight="480" />
+</TextureAtlas>

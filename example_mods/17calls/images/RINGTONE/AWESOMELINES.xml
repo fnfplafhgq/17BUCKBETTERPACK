@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="AWESOMELINES.png" width="2901" height="2343">
+	<SubTexture name="AWESOMELINES0000" x="1" y="1" width="1449" height="526" frameX="-0" frameY="-299" frameWidth="1449" frameHeight="827"/>
+	<SubTexture name="AWESOMELINES0001" x="1451" y="1" width="472" height="1449" rotated="true" frameX="-0" frameY="-353" frameWidth="1449" frameHeight="827"/>
+	<SubTexture name="AWESOMELINES0002" x="1" y="528" width="426" height="1449" rotated="true" frameX="-0" frameY="-399" frameWidth="1449" frameHeight="827"/>
+	<SubTexture name="AWESOMELINES0003" x="428" y="528" width="387" height="1449" rotated="true" frameX="-0" frameY="-438" frameWidth="1449" frameHeight="827"/>
+	<SubTexture name="AWESOMELINES0004" x="816" y="528" width="357" height="1449" rotated="true" frameX="-0" frameY="-468" frameWidth="1449" frameHeight="827"/>
+	<SubTexture name="AWESOMELINES0005" x="1448" y="1451" width="1449" height="331" frameX="-0" frameY="-494" frameWidth="1449" frameHeight="827"/>
+	<SubTexture name="AWESOMELINES0006" x="1924" y="1" width="313" height="1449" rotated="true" frameX="-0" frameY="-512" frameWidth="1449" frameHeight="827"/>
+	<SubTexture name="AWESOMELINES0007" x="2238" y="1" width="297" height="1449" rotated="true" frameX="-0" frameY="-528" frameWidth="1449" frameHeight="827"/>
+	<SubTexture name="AWESOMELINES0008" x="2536" y="1" width="287" height="1449" rotated="true" frameX="-0" frameY="-538" frameWidth="1449" frameHeight="827"/>
+	<SubTexture name="AWESOMELINES0009" x="1448" y="1783" width="1449" height="281" frameX="-0" frameY="-544" frameWidth="1449" frameHeight="827"/>
+	<SubTexture name="AWESOMELINES0010" x="1" y="2065" width="1449" height="277" frameX="-0" frameY="-548" frameWidth="1449" frameHeight="827"/>
+	<SubTexture name="AWESOMELINES0011" x="1174" y="528" width="273" height="1449" rotated="true" frameX="-0" frameY="-552" frameWidth="1449" frameHeight="827"/>
+	<SubTexture name="AWESOMELINES0012" x="1451" y="2065" width="1449" height="273" frameX="-0" frameY="-553" frameWidth="1449" frameHeight="827"/>
+	<SubTexture name="AWESOMELINES0013" x="1451" y="2065" width="1449" height="273" frameX="-0" frameY="-553" frameWidth="1449" frameHeight="827"/>
+</TextureAtlas>

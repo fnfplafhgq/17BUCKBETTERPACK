@@ -1,0 +1,127 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				120,
+				40
+			],
+			"loop": true,
+			"fps": 24,
+			"anim": "bruh",
+			"indices": [],
+			"name": "bruh"
+		},
+		{
+			"loop": true,
+			"offsets": [
+				120,
+				40
+			],
+			"anim": "idle-bruh",
+			"fps": 24,
+			"name": "bruh",
+			"indices": []
+		},
+		{
+			"offsets": [
+				120,
+				42
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "surprise",
+			"indices": [],
+			"name": "surpriseed"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				120,
+				42
+			],
+			"anim": "idle-surp",
+			"fps": 24,
+			"name": "surpriseed",
+			"indices": [
+				12,
+				13
+			]
+		},
+		{
+			"offsets": [
+				120,
+				40
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "idle",
+			"indices": [0,1,2,3,4,4,4,4,4,4],
+			"name": "i"
+		},
+		{
+			"offsets": [
+				117,
+				35
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "d"
+		},
+		{
+			"offsets": [
+				118,
+				42
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singUP",
+			"indices": [],
+			"name": "u"
+		},
+		{
+			"offsets": [
+				129,
+				40
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "l"
+		},
+		{
+			"offsets": [
+				111,
+				44
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "r"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/4cent_assets",
+	"position": [
+		-340,
+		0
+	],
+	"healthicon": "4ngel",
+	"flip_x": true,
+	"healthbar_colors": [
+		198,
+		167,
+		128
+	],
+	"camera_position": [
+		-30,
+		-110
+	],
+	"sing_duration": 6.1,
+	"scale": 1.1,
+	"_editor_isPlayer": false
+}

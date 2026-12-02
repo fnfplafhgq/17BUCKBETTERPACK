@@ -48,6 +48,7 @@ class MusicBeatState extends FlxState
 	public function addMobileControls(defaultDrawTarget:Bool = false):Void
 	{
 		var extraMode = MobileData.extraActions.get(ClientPrefs.data.extraButtons);
+		if (extraMode == null) extraMode = ExtraActions.NONE; // never crash because of a bad/old saved value
 
 		switch (MobileData.mode)
 		{
@@ -223,6 +224,13 @@ class MusicBeatState extends FlxState
 		if(nextState == FlxG.state)
 		{
 			resetState();
+			return;
+		}
+
+		// Better17BucksPack: the base game Freeplay is replaced by the custom menu (song "MENU").
+		if(Std.isOfType(nextState, states.FreeplayState))
+		{
+			states.CustomMenu.redirectFreeplay();
 			return;
 		}
 

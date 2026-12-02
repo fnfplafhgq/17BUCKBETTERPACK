@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="bruh.png" width="2119" height="2884">
+	<SubTexture name="idle0000" x="1" y="969" width="1061" height="936" frameX="-208" frameY="-303" frameWidth="1720" frameHeight="1730"/>
+	<SubTexture name="idle0001" x="1057" y="1" width="1057" height="947" frameX="-208" frameY="-293" frameWidth="1720" frameHeight="1730"/>
+	<SubTexture name="idle0002" x="1057" y="1917" width="1055" height="966" frameX="-209" frameY="-274" frameWidth="1720" frameHeight="1730"/>
+	<SubTexture name="idle0003" x="1" y="1" width="1055" height="967" frameX="-209" frameY="-273" frameWidth="1720" frameHeight="1730"/>
+	<SubTexture name="idle0004" x="1063" y="949" width="1055" height="967" frameX="-209" frameY="-273" frameWidth="1720" frameHeight="1730"/>
+	<SubTexture name="idle0005" x="1063" y="949" width="1055" height="967" frameX="-209" frameY="-273" frameWidth="1720" frameHeight="1730"/>
+	<SubTexture name="idle0006" x="1" y="1906" width="1055" height="967" frameX="-209" frameY="-273" frameWidth="1720" frameHeight="1730"/>
+</TextureAtlas>

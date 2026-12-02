@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<TextureAtlas imagePath="shoot.png">
+	
+	<SubTexture name="shoot0000" x="0" y="0" width="777" height="1012" frameX="-21" frameY="0" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0001" x="0" y="0" width="777" height="1012" frameX="-21" frameY="0" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0002" x="0" y="0" width="777" height="1012" frameX="-21" frameY="0" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0003" x="0" y="0" width="777" height="1012" frameX="-21" frameY="0" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0004" x="0" y="0" width="777" height="1012" frameX="-21" frameY="0" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0005" x="0" y="0" width="777" height="1012" frameX="-21" frameY="0" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0006" x="0" y="0" width="777" height="1012" frameX="-21" frameY="0" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0007" x="1575" y="1014" width="778" height="1010" frameX="-24" frameY="-2" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0008" x="1575" y="1014" width="778" height="1010" frameX="-24" frameY="-2" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0009" x="2355" y="1007" width="757" height="996" frameX="-29" frameY="-14" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0010" x="2355" y="1007" width="757" height="996" frameX="-29" frameY="-14" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0011" x="779" y="0" width="747" height="1012" frameX="-36" frameY="0" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0012" x="779" y="0" width="747" height="1012" frameX="-36" frameY="0" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0013" x="779" y="0" width="747" height="1012" frameX="-36" frameY="0" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0014" x="0" y="1014" width="747" height="1012" frameX="-36" frameY="0" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0015" x="0" y="1014" width="747" height="1012" frameX="-36" frameY="0" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0016" x="0" y="1014" width="747" height="1012" frameX="-36" frameY="0" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0017" x="0" y="1014" width="747" height="1012" frameX="-36" frameY="0" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0018" x="0" y="1014" width="747" height="1012" frameX="-36" frameY="0" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0019" x="2332" y="0" width="741" height="1005" frameX="-39" frameY="-7" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0020" x="2332" y="0" width="741" height="1005" frameX="-39" frameY="-7" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0021" x="2332" y="0" width="741" height="1005" frameX="-39" frameY="-7" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0022" x="3114" y="999" width="791" height="994" frameX="0" frameY="-18" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0023" x="3114" y="999" width="791" height="994" frameX="0" frameY="-18" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0024" x="3114" y="999" width="791" height="994" frameX="0" frameY="-18" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0025" x="1613" y="3042" width="779" height="1000" frameX="-10" frameY="-12" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0026" x="1613" y="3042" width="779" height="1000" frameX="-10" frameY="-12" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0027" x="1613" y="3042" width="779" height="1000" frameX="-10" frameY="-12" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0028" x="1613" y="3042" width="779" height="1000" frameX="-10" frameY="-12" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0029" x="1613" y="3042" width="779" height="1000" frameX="-10" frameY="-12" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0030" x="2394" y="3030" width="783" height="999" frameX="-10" frameY="-13" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0031" x="2394" y="3030" width="783" height="999" frameX="-10" frameY="-13" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0032" x="749" y="1014" width="824" height="1012" frameX="-31" frameY="0" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0033" x="749" y="1014" width="824" height="1012" frameX="-31" frameY="0" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0034" x="1528" y="0" width="802" height="1012" frameX="-33" frameY="0" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0035" x="1528" y="0" width="802" height="1012" frameX="-33" frameY="0" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0036" x="0" y="2028" width="805" height="1012" frameX="-33" frameY="0" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0037" x="0" y="2028" width="805" height="1012" frameX="-33" frameY="0" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0038" x="0" y="2028" width="805" height="1012" frameX="-33" frameY="0" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0039" x="0" y="2028" width="805" height="1012" frameX="-33" frameY="0" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0040" x="0" y="2028" width="805" height="1012" frameX="-33" frameY="0" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0041" x="0" y="2028" width="805" height="1012" frameX="-33" frameY="0" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0042" x="0" y="2028" width="805" height="1012" frameX="-33" frameY="0" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0043" x="0" y="2028" width="805" height="1012" frameX="-33" frameY="0" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0044" x="0" y="2028" width="805" height="1012" frameX="-33" frameY="0" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0045" x="0" y="2028" width="805" height="1012" frameX="-33" frameY="0" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0046" x="0" y="2028" width="805" height="1012" frameX="-33" frameY="0" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0047" x="0" y="2028" width="805" height="1012" frameX="-33" frameY="0" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0048" x="0" y="2028" width="805" height="1012" frameX="-33" frameY="0" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0049" x="0" y="2028" width="805" height="1012" frameX="-33" frameY="0" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0050" x="0" y="2028" width="805" height="1012" frameX="-33" frameY="0" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0051" x="0" y="2028" width="805" height="1012" frameX="-33" frameY="0" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0052" x="0" y="2028" width="805" height="1012" frameX="-33" frameY="0" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0053" x="807" y="2028" width="845" height="1012" frameX="-33" frameY="0" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0054" x="3075" y="0" width="831" height="997" frameX="-23" frameY="-15" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0055" x="3075" y="0" width="831" height="997" frameX="-23" frameY="-15" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0056" x="1654" y="2026" width="832" height="1002" frameX="-27" frameY="-10" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0057" x="1654" y="2026" width="832" height="1002" frameX="-27" frameY="-10" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0058" x="0" y="3042" width="807" height="1002" frameX="-25" frameY="-10" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0059" x="0" y="3042" width="807" height="1002" frameX="-25" frameY="-10" frameWidth="889" frameHeight="1012"/>
+	<SubTexture name="shoot0060" x="809" y="3042" width="802" height="1002" frameX="-25" frameY="-10" frameWidth="889" frameHeight="1012"/>
+	
+</TextureAtlas>

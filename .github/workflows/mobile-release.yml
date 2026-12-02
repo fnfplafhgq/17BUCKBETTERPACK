@@ -1,5 +1,11 @@
 name: Mobile + Release
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+    inputs:
+      build_ios:
+        description: "Also build the iOS .ipa (unsigned)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -7,7 +13,6 @@ permissions:
 
 env:
   PROJECT_NAME: PsychEngine
-  REPO_PATH: kittycathy233/FNF-PsychEngine-Mobile-1.0.4
 
 jobs:
   get-commit-hash:
@@ -15,73 +20,73 @@ jobs:
     outputs:
       commit_hash: ${{ steps.get_commit_hash.outputs.COMMIT_HASH }}
     steps:
-      - name: Check Repository
-        run: |
-          echo "GITHUB_REPOSITORY: $GITHUB_REPOSITORY"
-          echo "REPO_PATH: ${{ env.REPO_PATH }}"
-          if [[ "$GITHUB_REPOSITORY" != "${{ env.REPO_PATH }}" ]]; then
-            echo "Doesn't seem to be correct, returning SIGABRT..."
-            exit 6
-          else
-            echo "Seems to be correct..."
-          fi
-
       - name: Get latest commit hash
         id: get_commit_hash
         run: |
           commit_hash=${GITHUB_SHA::7}
           echo "Latest commit hash is $commit_hash"
-          echo "::set-output name=COMMIT_HASH::$commit_hash"
+          echo "COMMIT_HASH=$commit_hash" >> "$GITHUB_OUTPUT"
 
-  build:
-    name: ${{ matrix.name }}
+  build-android:
+    name: Android
     needs: get-commit-hash
-    strategy:
-      matrix:
-        include:
-          - name: Android
-            os: macos-15
-            buildArgs: "android -final -D officialBuild"
-            setupCommand: sh ./setup/unix.sh
-            artifactName: androidBuild
-            artifactPath: "export/release/android/bin/app/build/outputs/apk/release/*.apk"
-          - name: iOS
-            os: macos-13
-            setupCommand: sh ./setup/unix.sh
-            buildArgs: "ios -final -nosign -D officialBuild"
-            artifactName: iOSBuild
-            artifactPath: "export/release/ios/build/Release-iphoneos/*.ipa"
     uses: ./.github/workflows/build.yml
     with:
-        name: ${{ matrix.name }}
-        os: ${{ matrix.os }}
-        setupCommand: ${{ matrix.setupCommand }}
-        buildArgs: ${{ matrix.buildArgs }}
-        artifactName: ${{ matrix.artifactName }}
-        artifactPath: ${{ matrix.artifactPath }}
+      name: Android
+      os: ubuntu-latest
+      setupCommand: sh ./setup/unix.sh
+      buildArgs: "android -final -D officialBuild"
+      artifactName: androidBuild
+      artifactPath: "export/release/android/bin/app/build/outputs/apk/release/*.apk"
+
+  build-ios:
+    name: iOS
+    needs: get-commit-hash
+    if: ${{ inputs.build_ios }}
+    uses: ./.github/workflows/build.yml
+    with:
+      name: iOS
+      os: macos-15
+      setupCommand: sh ./setup/unix.sh
+      buildArgs: "ios -final -nosign -D officialBuild"
+      artifactName: iOSBuild
+      artifactPath: "export/release/ios/build/Release-iphoneos/*.ipa"
 
   Releaser:
-    needs: [get-commit-hash, build]
+    needs: [get-commit-hash, build-android, build-ios]
+    # the Android build is required, the iOS one is optional (skipped unless requested)
+    if: ${{ !cancelled() && needs.build-android.result == 'success' && (needs.build-ios.result == 'success' || needs.build-ios.result == 'skipped') }}
     runs-on: ubuntu-latest
     permissions: write-all
     steps:
       - name: Download Android Build
-        uses: actions/download-artifact@main
+        uses: actions/download-artifact@v4
         with:
-           name: androidBuild
-           path: /home/runner
+          name: androidBuild
+          path: release/android
 
-      - name: Move Android File
-        run: mv /home/runner/${{ env.PROJECT_NAME }}-release.apk /home/runner/${{ env.PROJECT_NAME }}-Android.apk
+      - name: Rename Android File
+        run: |
+          mkdir -p release/out
+          apk="$(find release/android -name '*.apk' | head -n 1)"
+          if [ -z "$apk" ]; then
+            echo "No .apk found in the Android artifact"
+            exit 1
+          fi
+          mv "$apk" "release/out/${{ env.PROJECT_NAME }}-Android.apk"
 
       - name: Download iOS Build
-        uses: actions/download-artifact@main
+        if: ${{ needs.build-ios.result == 'success' }}
+        uses: actions/download-artifact@v4
         with:
-           name: iOSBuild
-           path: ${{ github.workspace }}
+          name: iOSBuild
+          path: release/ios
 
       - name: Zip iOS Build For Release
-        run: zip -r /home/runner/${{ env.PROJECT_NAME }}-iOS.zip ${{ github.workspace }}/${{ env.PROJECT_NAME }}.ipa
+        if: ${{ needs.build-ios.result == 'success' }}
+        run: |
+          ipa="$(find release/ios -name '*.ipa' | head -n 1)"
+          zip -j "release/out/${{ env.PROJECT_NAME }}-iOS.zip" "$ipa"
 
       - name: Publish The Release
         uses: softprops/action-gh-release@v2
@@ -90,5 +95,4 @@ jobs:
           tag_name: "devbuild-${{ needs.get-commit-hash.outputs.commit_hash }}"
           prerelease: true
           files: |
-            /home/runner/*.apk
-            /home/runner/*.zip
+            release/out/*

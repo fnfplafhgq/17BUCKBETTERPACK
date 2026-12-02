@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="pohsanboo.png">
+<SubTexture name="down0000" x="0" y="0" width="255" height="276" frameX="-159" frameY="-149" frameWidth="640" frameHeight="480" />
+<SubTexture name="down0001" x="255" y="0" width="248" height="282" frameX="-162" frameY="-143" frameWidth="640" frameHeight="480" />
+<SubTexture name="idle0000" x="503" y="0" width="188" height="325" frameX="-212" frameY="-96" frameWidth="640" frameHeight="480" />
+<SubTexture name="left0000" x="0" y="325" width="204" height="327" frameX="-185" frameY="-94" frameWidth="640" frameHeight="480" />
+<SubTexture name="left0001" x="204" y="325" width="199" height="327" frameX="-195" frameY="-94" frameWidth="640" frameHeight="480" />
+<SubTexture name="right0000" x="403" y="325" width="240" height="323" frameX="-225" frameY="-101" frameWidth="640" frameHeight="480" />
+<SubTexture name="right0001" x="0" y="652" width="234" height="324" frameX="-223" frameY="-99" frameWidth="640" frameHeight="480" />
+<SubTexture name="up0000" x="234" y="652" width="186" height="381" frameX="-214" frameY="-46" frameWidth="640" frameHeight="480" />
+<SubTexture name="up0001" x="420" y="652" width="192" height="370" frameX="-208" frameY="-58" frameWidth="640" frameHeight="480" />
+<SubTexture name="dead0000" x="0" y="1033" width="374" height="175" frameX="-116" frameY="-257" frameWidth="640" frameHeight="480" />
+<SubTexture name="dead0001" x="374" y="1033" width="374" height="175" frameX="-116" frameY="-257" frameWidth="640" frameHeight="480" />
+</TextureAtlas>

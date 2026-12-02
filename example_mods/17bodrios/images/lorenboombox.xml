@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="lorenboombox.png">
+	<!-- Created with Adobe Animate version 24.0.3.19 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="boombox beat0000" x="0" y="0" width="675" height="298"/>
+	<SubTexture name="boombox beat0001" x="0" y="0" width="675" height="298"/>
+	<SubTexture name="boombox beat0002" x="0" y="298" width="671" height="296" frameX="-2" frameY="-2" frameWidth="675" frameHeight="298"/>
+	<SubTexture name="boombox beat0003" x="0" y="298" width="671" height="296" frameX="-2" frameY="-2" frameWidth="675" frameHeight="298"/>
+	<SubTexture name="boombox beat0004" x="0" y="594" width="670" height="295" frameX="-2" frameY="-3" frameWidth="675" frameHeight="298"/>
+	<SubTexture name="boombox beat0005" x="0" y="594" width="670" height="295" frameX="-2" frameY="-3" frameWidth="675" frameHeight="298"/>
+	<SubTexture name="boombox beat0006" x="0" y="594" width="670" height="295" frameX="-2" frameY="-3" frameWidth="675" frameHeight="298"/>
+	<SubTexture name="boombox beat0007" x="0" y="594" width="670" height="295" frameX="-2" frameY="-3" frameWidth="675" frameHeight="298"/>
+	<SubTexture name="boombox beat0008" x="0" y="594" width="670" height="295" frameX="-2" frameY="-3" frameWidth="675" frameHeight="298"/>
+	<SubTexture name="boombox beat0009" x="0" y="594" width="670" height="295" frameX="-2" frameY="-3" frameWidth="675" frameHeight="298"/>
+	<SubTexture name="boombox beat0010" x="0" y="594" width="670" height="295" frameX="-2" frameY="-3" frameWidth="675" frameHeight="298"/>
+	<SubTexture name="boombox beat0011" x="0" y="594" width="670" height="295" frameX="-2" frameY="-3" frameWidth="675" frameHeight="298"/>
+	<SubTexture name="boombox beat0012" x="0" y="594" width="670" height="295" frameX="-2" frameY="-3" frameWidth="675" frameHeight="298"/>
+	<SubTexture name="boombox beat0013" x="0" y="594" width="670" height="295" frameX="-2" frameY="-3" frameWidth="675" frameHeight="298"/>
+</TextureAtlas>

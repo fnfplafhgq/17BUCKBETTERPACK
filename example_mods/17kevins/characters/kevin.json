@@ -1,0 +1,201 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "idle",
+			"indices": [],
+			"name": "idle"
+		},
+		{
+			"offsets": [
+				71,
+				-10
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "singLEFT"
+		},
+		{
+			"offsets": [
+				1,
+				-83
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "singDOWN"
+		},
+		{
+			"offsets": [
+				-22,
+				106
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singUP",
+			"indices": [],
+			"name": "singUP"
+		},
+		{
+			"offsets": [
+				-69,
+				38
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "singRIGHT"
+		},
+		{
+			"offsets": [
+				-17,
+				-7
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "idle-alt",
+			"indices": [],
+			"name": "altIdle"
+		},
+		{
+			"offsets": [
+				26,
+				-22
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singLEFT-alt",
+			"indices": [],
+			"name": "altLEFT"
+		},
+		{
+			"offsets": [
+				8,
+				-80
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singDOWN-alt",
+			"indices": [],
+			"name": "altDOWN"
+		},
+		{
+			"offsets": [
+				-62,
+				69
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singUP-alt",
+			"indices": [],
+			"name": "altUP"
+		},
+		{
+			"offsets": [
+				-105,
+				-22
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singRIGHT-alt",
+			"indices": [],
+			"name": "altRIGHT"
+		},
+		{
+			"offsets": [
+				133,
+				-24
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singLEFT-dance",
+			"indices": [],
+			"name": "danceLEFT"
+		},
+		{
+			"offsets": [
+				-28,
+				0
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singDOWN-dance",
+			"indices": [],
+			"name": "danceDOWN"
+		},
+		{
+			"offsets": [
+				-12,
+				10
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singUP-dance",
+			"indices": [],
+			"name": "danceUP"
+		},
+		{
+			"offsets": [
+				-113,
+				7
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singRIGHT-dance",
+			"indices": [],
+			"name": "danceRIGHT"
+		},
+		{
+			"offsets": [
+				21,
+				1
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "shoot",
+			"indices": [],
+			"name": "shoot"
+		},
+		{
+			"loop": true,
+			"offsets": [
+				115,
+				42
+			],
+			"anim": "idle-dance",
+			"fps": 24,
+			"name": "danceIdle",
+			"indices": []
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/kevin/main",
+	"position": [
+		-170,
+		-160
+	],
+	"healthicon": "kevin",
+	"flip_x": false,
+	"healthbar_colors": [
+		111,
+		98,
+		162
+	],
+	"camera_position": [
+		20,
+		-50
+	],
+	"sing_duration": 6,
+	"scale": 1,
+	"_editor_isPlayer": false
+}

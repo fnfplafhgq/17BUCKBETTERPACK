@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="ready.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="ready0000" x="2159" y="1762" width="100" height="145" frameX="-93" frameY="-77" frameWidth="512" frameHeight="288"/>
+	<SubTexture name="ready0001" x="1978" y="1762" width="181" height="147" frameX="-92" frameY="-78" frameWidth="512" frameHeight="288"/>
+	<SubTexture name="ready0002" x="1978" y="1615" width="260" height="147" frameX="-93" frameY="-77" frameWidth="512" frameHeight="288"/>
+	<SubTexture name="ready0003" x="1978" y="882" width="319" height="147" frameX="-93" frameY="-77" frameWidth="512" frameHeight="288"/>
+	<SubTexture name="ready0004" x="1978" y="1029" width="319" height="147" frameX="-93" frameY="-77" frameWidth="512" frameHeight="288"/>
+	<SubTexture name="ready0005" x="1978" y="735" width="319" height="147" frameX="-93" frameY="-77" frameWidth="512" frameHeight="288"/>
+	<SubTexture name="ready0006" x="1978" y="441" width="319" height="147" frameX="-93" frameY="-77" frameWidth="512" frameHeight="288"/>
+	<SubTexture name="ready0007" x="1978" y="294" width="320" height="147" frameX="-93" frameY="-77" frameWidth="512" frameHeight="288"/>
+	<SubTexture name="ready0008" x="1516" y="810" width="320" height="148" frameX="-92" frameY="-76" frameWidth="512" frameHeight="288"/>
+	<SubTexture name="ready0009" x="1516" y="1106" width="319" height="148" frameX="-93" frameY="-76" frameWidth="512" frameHeight="288"/>
+	<SubTexture name="ready0010" x="1978" y="1176" width="319" height="147" frameX="-93" frameY="-77" frameWidth="512" frameHeight="288"/>
+	<SubTexture name="ready0011" x="0" y="1930" width="321" height="146" frameX="-92" frameY="-78" frameWidth="512" frameHeight="288"/>
+	<SubTexture name="ready0012" x="1978" y="147" width="320" height="147" frameX="-92" frameY="-77" frameWidth="512" frameHeight="288"/>
+	<SubTexture name="ready0013" x="1978" y="588" width="319" height="147" frameX="-93" frameY="-77" frameWidth="512" frameHeight="288"/>
+	<SubTexture name="ready0014" x="1978" y="1323" width="320" height="146" frameX="-92" frameY="-78" frameWidth="512" frameHeight="288"/>
+	<SubTexture name="ready0015" x="1452" y="1765" width="319" height="148" frameX="-93" frameY="-76" frameWidth="512" frameHeight="288"/>
+	<SubTexture name="ready0016" x="1516" y="958" width="319" height="148" frameX="-93" frameY="-76" frameWidth="512" frameHeight="288"/>
+	<SubTexture name="ready0017" x="1516" y="662" width="321" height="148" frameX="-92" frameY="-76" frameWidth="512" frameHeight="288"/>
+	<SubTexture name="ready0018" x="1978" y="0" width="320" height="147" frameX="-92" frameY="-77" frameWidth="512" frameHeight="288"/>
+	<SubTexture name="ready0019" x="1978" y="1469" width="319" height="146" frameX="-93" frameY="-78" frameWidth="512" frameHeight="288"/>
+	<SubTexture name="ready0020" x="0" y="0" width="516" height="292" frameX="2" frameY="2" frameWidth="512" frameHeight="288"/>
+	<SubTexture name="ready0021" x="0" y="292" width="516" height="292" frameX="2" frameY="2" frameWidth="512" frameHeight="288"/>
+	<SubTexture name="ready0022" x="0" y="584" width="516" height="282" frameX="2" frameY="-8" frameWidth="512" frameHeight="288"/>
+	<SubTexture name="ready0023" x="484" y="1336" width="516" height="198" frameX="2" frameY="-50" frameWidth="512" frameHeight="288"/>
+	<SubTexture name="ready0024" x="1516" y="456" width="420" height="206" frameX="-51" frameY="-46" frameWidth="512" frameHeight="288"/>
+	<SubTexture name="ready0025" x="1516" y="235" width="442" height="221" frameX="-41" frameY="-38" frameWidth="512" frameHeight="288"/>
+	<SubTexture name="ready0026" x="1516" y="0" width="462" height="235" frameX="-32" frameY="-31" frameWidth="512" frameHeight="288"/>
+	<SubTexture name="ready0027" x="1032" y="0" width="484" height="249" frameX="-22" frameY="-23" frameWidth="512" frameHeight="288"/>
+	<SubTexture name="ready0028" x="1032" y="249" width="484" height="245" frameX="-22" frameY="-25" frameWidth="512" frameHeight="288"/>
+	<SubTexture name="ready0029" x="1032" y="494" width="484" height="243" frameX="-22" frameY="-26" frameWidth="512" frameHeight="288"/>
+	<SubTexture name="ready0030" x="0" y="866" width="484" height="240" frameX="-22" frameY="-28" frameWidth="512" frameHeight="288"/>
+	<SubTexture name="ready0031" x="484" y="866" width="484" height="236" frameX="-22" frameY="-30" frameWidth="512" frameHeight="288"/>
+	<SubTexture name="ready0032" x="968" y="866" width="484" height="234" frameX="-22" frameY="-31" frameWidth="512" frameHeight="288"/>
+	<SubTexture name="ready0033" x="0" y="1106" width="484" height="230" frameX="-22" frameY="-33" frameWidth="512" frameHeight="288"/>
+	<SubTexture name="ready0034" x="484" y="1106" width="484" height="227" frameX="-22" frameY="-34" frameWidth="512" frameHeight="288"/>
+	<SubTexture name="ready0035" x="968" y="1106" width="484" height="222" frameX="-22" frameY="-36" frameWidth="512" frameHeight="288"/>
+	<SubTexture name="ready0036" x="0" y="1336" width="484" height="218" frameX="-22" frameY="-38" frameWidth="512" frameHeight="288"/>
+	<SubTexture name="ready0037" x="0" y="1554" width="484" height="211" frameX="-22" frameY="-40" frameWidth="512" frameHeight="288"/>
+	<SubTexture name="ready0038" x="484" y="1554" width="484" height="201" frameX="-22" frameY="-43" frameWidth="512" frameHeight="288"/>
+	<SubTexture name="ready0039" x="1000" y="1336" width="484" height="192" frameX="-22" frameY="-46" frameWidth="512" frameHeight="288"/>
+	<SubTexture name="ready0040" x="1484" y="1336" width="484" height="177" frameX="-22" frameY="-47" frameWidth="512" frameHeight="288"/>
+	<SubTexture name="ready0041" x="968" y="1554" width="484" height="167" frameX="-22" frameY="-47" frameWidth="512" frameHeight="288"/>
+	<SubTexture name="ready0042" x="484" y="1765" width="484" height="163" frameX="-22" frameY="-48" frameWidth="512" frameHeight="288"/>
+	<SubTexture name="ready0043" x="0" y="1765" width="484" height="165" frameX="-22" frameY="-47" frameWidth="512" frameHeight="288"/>
+	<SubTexture name="ready0044" x="968" y="1765" width="484" height="163" frameX="-22" frameY="-48" frameWidth="512" frameHeight="288"/>
+	<SubTexture name="ready0045" x="1452" y="1554" width="484" height="166" frameX="-22" frameY="-46" frameWidth="512" frameHeight="288"/>
+	<SubTexture name="ready0046" x="968" y="1765" width="484" height="163" frameX="-22" frameY="-48" frameWidth="512" frameHeight="288"/>
+	<SubTexture name="ready0047" x="516" y="584" width="516" height="239" frameX="2" frameY="-34" frameWidth="512" frameHeight="288"/>
+	<SubTexture name="ready0048" x="516" y="292" width="516" height="292" frameX="2" frameY="2" frameWidth="512" frameHeight="288"/>
+	<SubTexture name="ready0049" x="516" y="0" width="516" height="292" frameX="2" frameY="2" frameWidth="512" frameHeight="288"/>
+</TextureAtlas>
