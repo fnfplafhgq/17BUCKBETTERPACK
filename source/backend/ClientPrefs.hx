@@ -59,8 +59,9 @@ import states.TitleState;
 	public var checkForUpdates:Bool = true;
 	public var comboStacking:Bool = true;
 	public var gameplaySettings:Map<String, Dynamic> = [
-		'scrollspeed' => 1.0,
-		'scrolltype' => 'multiplicative', 
+		// Better17BucksPack: scroll type "constant" and speed 3 by default
+		'scrollspeed' => 3.0,
+		'scrolltype' => 'constant',
 		// anyone reading this, amod is multiplicative speed mod, cmod is constant speed mod, and xmod is bpm based speed mod.
 		// an amod example would be chartSpeed * multiplier
 		// cmod would just be constantSpeed = chartSpeed
@@ -247,6 +248,8 @@ class ClientPrefs {
 			for (name => value in savedMap)
 				data.gameplaySettings.set(name, value);
 		}
+
+		enforcePackDefaults();
 		
 		// flixel automatically saves your volume!
 		if(FlxG.save.data.volume != null)
@@ -279,6 +282,32 @@ class ClientPrefs {
 					if(mobileBinds.exists(control)) mobileBinds.set(control, keys);
 			}
 			reloadVolumeKeys();
+		}
+	}
+
+	/**
+	 * Better17BucksPack: options that were removed from the Options menu are kept at their default value,
+	 * so an old save can never leave the player stuck with a hidden option turned on.
+	 * The scroll type is "constant" with speed 3 on the first launch of this version (a save from before it is migrated once);
+	 * after that the player can still change it in the Gameplay Changers.
+	 */
+	static function enforcePackDefaults():Void
+	{
+		data.extraButtons = 'NONE';
+		data.wideScreen = false;
+		data.hitboxPos = true;
+		data.dynamicColors = true;
+
+		data.downScroll = false;
+		data.opponentStrums = true;
+		data.popUpRating = true;
+		data.guitarHeroSustains = true;
+
+		if(FlxG.save.data.packScrollDefault != true)
+		{
+			data.gameplaySettings.set('scrolltype', 'constant');
+			data.gameplaySettings.set('scrollspeed', 3.0);
+			FlxG.save.data.packScrollDefault = true;
 		}
 	}
 

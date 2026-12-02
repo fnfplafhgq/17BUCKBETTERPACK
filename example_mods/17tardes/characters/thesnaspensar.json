@@ -1,0 +1,80 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				10,
+				-28
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "idk wich pose is this good luck",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-246,
+				0
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "righ",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-125,
+				19
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "rig0",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-78,
+				-110
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "yep",
+			"indices": []
+		},
+		{
+			"offsets": [
+				-150,
+				0
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "idle",
+			"loop": false,
+			"name": "20"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/peraysnas",
+	"position": [
+		-30,
+		0
+	],
+	"healthicon": "face",
+	"flip_x": false,
+	"healthbar_colors": [
+		161,
+		161,
+		161
+	],
+	"camera_position": [
+		-150,
+		70
+	],
+	"sing_duration": 4,
+	"scale": 1,
+	"_editor_isPlayer": false
+}

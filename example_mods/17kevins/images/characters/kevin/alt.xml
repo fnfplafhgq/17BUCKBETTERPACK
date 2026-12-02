@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<TextureAtlas imagePath="alt.png">
+	
+	<SubTexture name="altIdle0000" x="3477" y="0" width="603" height="997" frameX="-43" frameY="-9" frameWidth="655" frameHeight="1006"/>
+	<SubTexture name="altIdle0001" x="2850" y="0" width="625" height="993" frameX="-30" frameY="-13" frameWidth="655" frameHeight="1006"/>
+	<SubTexture name="altIdle0002" x="5404" y="0" width="634" height="1003" frameX="-4" frameY="-3" frameWidth="655" frameHeight="1006"/>
+	<SubTexture name="altIdle0003" x="6040" y="0" width="643" height="1006" frameX="0" frameY="0" frameWidth="655" frameHeight="1006"/>
+	
+	<SubTexture name="altLEFT0000" x="2203" y="0" width="645" height="991" frameX="-3" frameY="-8" frameWidth="648" frameHeight="1000"/>
+	<SubTexture name="altLEFT0001" x="4755" y="0" width="647" height="999" frameX="0" frameY="0" frameWidth="648" frameHeight="1000"/>
+	
+	<SubTexture name="altDOWN0000" x="0" y="0" width="760" height="921" frameX="-19" frameY="-12" frameWidth="779" frameHeight="933"/>
+	<SubTexture name="altDOWN0001" x="762" y="0" width="750" height="933" frameX="0" frameY="0" frameWidth="779" frameHeight="933"/>
+	
+	<SubTexture name="altUP0000" x="7304" y="0" width="609" height="1101" frameX="0" frameY="0" frameWidth="617" frameHeight="1101"/>
+	<SubTexture name="altUP0001" x="6685" y="0" width="617" height="1091" frameX="0" frameY="-10" frameWidth="617" frameHeight="1101"/>
+	
+	<SubTexture name="altRIGHT0000" x="1514" y="0" width="687" height="990" frameX="-20" frameY="-8" frameWidth="707" frameHeight="999"/>
+	<SubTexture name="altRIGHT0001" x="4082" y="0" width="671" height="998" frameX="0" frameY="0" frameWidth="707" frameHeight="999"/>
+	
+</TextureAtlas>

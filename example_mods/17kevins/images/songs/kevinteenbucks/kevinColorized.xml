@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<TextureAtlas imagePath="kevinColorized.png">
+	
+	<SubTexture name="idle0000" x="0" y="0" width="555" height="451"/>
+	<SubTexture name="idle0001" x="557" y="0" width="555" height="451"/>
+	
+	<SubTexture name="singLEFT0000" x="2228" y="0" width="555" height="451"/>
+	<SubTexture name="singLEFT0001" x="2785" y="0" width="555" height="451"/>
+	
+	<SubTexture name="singDOWN0000" x="1114" y="0" width="555" height="451"/>
+	<SubTexture name="singDOWN0001" x="1671" y="0" width="555" height="451"/>
+	
+	<SubTexture name="singUP0000" x="4456" y="0" width="555" height="451"/>
+	<SubTexture name="singUP0001" x="5013" y="0" width="555" height="451"/>
+	
+	<SubTexture name="singRIGHT0000" x="3342" y="0" width="555" height="451"/>
+	<SubTexture name="singRIGHT0001" x="3899" y="0" width="555" height="451"/>
+	
+</TextureAtlas>

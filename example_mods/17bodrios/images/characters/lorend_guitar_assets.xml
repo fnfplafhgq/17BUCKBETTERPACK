@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="lorend_guitar_assets.png" width="2335" height="2017">
+	<SubTexture name="downguitarloren0000" x="0.5" y="1440" width="554" height="512" rotated="true" frameX="-5" frameY="-10" frameWidth="517" frameHeight="564"/>
+	<SubTexture name="downguitarloren0001" x="0.5" y="1440" width="554" height="512" rotated="true" frameX="-5" frameY="-10" frameWidth="517" frameHeight="564"/>
+	<SubTexture name="downguitarloren0002" x="1081.5" y="1503.5" width="547" height="513" rotated="true" frameX="-0" frameY="-0" frameWidth="517" frameHeight="564"/>
+	<SubTexture name="downguitarloren0003" x="1081.5" y="1503.5" width="547" height="513" rotated="true" frameX="-0" frameY="-0" frameWidth="517" frameHeight="564"/>
+	<SubTexture name="downguitarloren0004" x="1629" y="1503.5" width="547" height="513" rotated="true" frameX="-0" frameY="-0" frameWidth="517" frameHeight="564"/>
+	<SubTexture name="downguitarloren0005" x="1629" y="1503.5" width="547" height="513" rotated="true" frameX="-0" frameY="-0" frameWidth="517" frameHeight="564"/>
+	<SubTexture name="downguitarloren0006" x="1629" y="1503.5" width="547" height="513" rotated="true" frameX="-0" frameY="-0" frameWidth="517" frameHeight="564"/>
+	<SubTexture name="downguitarloren0007" x="1629" y="1503.5" width="547" height="513" rotated="true" frameX="-0" frameY="-0" frameWidth="517" frameHeight="564"/>
+	<SubTexture name="downguitarloren0008" x="1629" y="1503.5" width="547" height="513" rotated="true" frameX="-0" frameY="-0" frameWidth="517" frameHeight="564"/>
+	<SubTexture name="downguitarloren0009" x="1629" y="1503.5" width="547" height="513" rotated="true" frameX="-0" frameY="-0" frameWidth="517" frameHeight="564"/>
+	<SubTexture name="downguitarloren0010" x="1629" y="1503.5" width="547" height="513" rotated="true" frameX="-0" frameY="-0" frameWidth="517" frameHeight="564"/>
+	<SubTexture name="downguitarloren0011" x="1629" y="1503.5" width="547" height="513" rotated="true" frameX="-0" frameY="-0" frameWidth="517" frameHeight="564"/>
+	<SubTexture name="downguitarloren0012" x="1629" y="1503.5" width="547" height="513" rotated="true" frameX="-0" frameY="-0" frameWidth="517" frameHeight="564"/>
+	<SubTexture name="downguitarloren0013" x="1629" y="1503.5" width="547" height="513" rotated="true" frameX="-0" frameY="-0" frameWidth="517" frameHeight="564"/>
+	<SubTexture name="idleguitarloren0000" x="1605.5" y="484" width="514" height="507" rotated="true" frameX="-9" frameY="-11.5" frameWidth="516.5" frameHeight="526"/>
+	<SubTexture name="idleguitarloren0001" x="1605.5" y="484" width="514" height="507" rotated="true" frameX="-9" frameY="-11.5" frameWidth="516.5" frameHeight="526"/>
+	<SubTexture name="idleguitarloren0002" x="0.5" y="920.5" width="524" height="507.5" rotated="true" frameX="-7" frameY="-1.5" frameWidth="516.5" frameHeight="526"/>
+	<SubTexture name="idleguitarloren0003" x="0.5" y="920.5" width="524" height="507.5" rotated="true" frameX="-7" frameY="-1.5" frameWidth="516.5" frameHeight="526"/>
+	<SubTexture name="idleguitarloren0004" x="1050" y="930" width="524.5" height="510.5" rotated="true" frameX="-2" frameY="-1.5" frameWidth="516.5" frameHeight="526"/>
+	<SubTexture name="idleguitarloren0005" x="1050" y="930" width="524.5" height="510.5" rotated="true" frameX="-2" frameY="-1.5" frameWidth="516.5" frameHeight="526"/>
+	<SubTexture name="idleguitarloren0006" x="1575" y="991.5" width="526" height="511.5" rotated="true" frameX="-0.5" frameY="-0" frameWidth="516.5" frameHeight="526"/>
+	<SubTexture name="idleguitarloren0007" x="1575" y="991.5" width="526" height="511.5" rotated="true" frameX="-0.5" frameY="-0" frameWidth="516.5" frameHeight="526"/>
+	<SubTexture name="idleguitarloren0008" x="555" y="1441" width="526" height="512" rotated="true" frameX="-0" frameY="-0" frameWidth="516.5" frameHeight="526"/>
+	<SubTexture name="idleguitarloren0009" x="555" y="1441" width="526" height="512" rotated="true" frameX="-0" frameY="-0" frameWidth="516.5" frameHeight="526"/>
+	<SubTexture name="idleguitarloren0010" x="555" y="1441" width="526" height="512" rotated="true" frameX="-0" frameY="-0" frameWidth="516.5" frameHeight="526"/>
+	<SubTexture name="idleguitarloren0011" x="555" y="1441" width="526" height="512" rotated="true" frameX="-0" frameY="-0" frameWidth="516.5" frameHeight="526"/>
+	<SubTexture name="idleguitarloren0012" x="555" y="1441" width="526" height="512" rotated="true" frameX="-0" frameY="-0" frameWidth="516.5" frameHeight="526"/>
+	<SubTexture name="idleguitarloren0013" x="555" y="1441" width="526" height="512" rotated="true" frameX="-0" frameY="-0" frameWidth="516.5" frameHeight="526"/>
+	<SubTexture name="leftguitarloren0000" x="525" y="930" width="524.5" height="509.5" rotated="true" frameX="-0" frameY="-6.5" frameWidth="531" frameHeight="531"/>
+	<SubTexture name="leftguitarloren0001" x="525" y="930" width="524.5" height="509.5" rotated="true" frameX="-0" frameY="-6.5" frameWidth="531" frameHeight="531"/>
+	<SubTexture name="leftguitarloren0002" x="542.5" y="432" width="531" height="497.5" rotated="true" frameX="-33.5" frameY="-0" frameWidth="531" frameHeight="531"/>
+	<SubTexture name="leftguitarloren0003" x="542.5" y="432" width="531" height="497.5" rotated="true" frameX="-33.5" frameY="-0" frameWidth="531" frameHeight="531"/>
+	<SubTexture name="leftguitarloren0004" x="1074" y="432" width="531" height="497.5" rotated="true" frameX="-33.5" frameY="-0" frameWidth="531" frameHeight="531"/>
+	<SubTexture name="leftguitarloren0005" x="1074" y="432" width="531" height="497.5" rotated="true" frameX="-33.5" frameY="-0" frameWidth="531" frameHeight="531"/>
+	<SubTexture name="leftguitarloren0006" x="1074" y="432" width="531" height="497.5" rotated="true" frameX="-33.5" frameY="-0" frameWidth="531" frameHeight="531"/>
+	<SubTexture name="leftguitarloren0007" x="1074" y="432" width="531" height="497.5" rotated="true" frameX="-33.5" frameY="-0" frameWidth="531" frameHeight="531"/>
+	<SubTexture name="leftguitarloren0008" x="1074" y="432" width="531" height="497.5" rotated="true" frameX="-33.5" frameY="-0" frameWidth="531" frameHeight="531"/>
+	<SubTexture name="leftguitarloren0009" x="1074" y="432" width="531" height="497.5" rotated="true" frameX="-33.5" frameY="-0" frameWidth="531" frameHeight="531"/>
+	<SubTexture name="leftguitarloren0010" x="1074" y="432" width="531" height="497.5" rotated="true" frameX="-33.5" frameY="-0" frameWidth="531" frameHeight="531"/>
+	<SubTexture name="leftguitarloren0011" x="1074" y="432" width="531" height="497.5" rotated="true" frameX="-33.5" frameY="-0" frameWidth="531" frameHeight="531"/>
+	<SubTexture name="leftguitarloren0012" x="1074" y="432" width="531" height="497.5" rotated="true" frameX="-33.5" frameY="-0" frameWidth="531" frameHeight="531"/>
+	<SubTexture name="leftguitarloren0013" x="1074" y="432" width="531" height="497.5" rotated="true" frameX="-33.5" frameY="-0" frameWidth="531" frameHeight="531"/>
+	<SubTexture name="rightguitarloren0000" x="0.5" y="431" width="541.5" height="489" rotated="true" frameX="-15" frameY="-6.5" frameWidth="504" frameHeight="548"/>
+	<SubTexture name="rightguitarloren0001" x="0.5" y="431" width="541.5" height="489" rotated="true" frameX="-15" frameY="-6.5" frameWidth="504" frameHeight="548"/>
+	<SubTexture name="rightguitarloren0002" x="1786" y="0.5" width="548" height="483" rotated="true" frameX="-0.5" frameY="-0" frameWidth="504" frameHeight="548"/>
+	<SubTexture name="rightguitarloren0003" x="1786" y="0.5" width="548" height="483" rotated="true" frameX="-0.5" frameY="-0" frameWidth="504" frameHeight="548"/>
+	<SubTexture name="rightguitarloren0004" x="1786" y="0.5" width="548" height="483" rotated="true" frameX="-0.5" frameY="-0" frameWidth="504" frameHeight="548"/>
+	<SubTexture name="rightguitarloren0005" x="1786" y="0.5" width="548" height="483" rotated="true" frameX="-0.5" frameY="-0" frameWidth="504" frameHeight="548"/>
+	<SubTexture name="rightguitarloren0006" x="1786" y="0.5" width="548" height="483" rotated="true" frameX="-0.5" frameY="-0" frameWidth="504" frameHeight="548"/>
+	<SubTexture name="rightguitarloren0007" x="1786" y="0.5" width="548" height="483" rotated="true" frameX="-0.5" frameY="-0" frameWidth="504" frameHeight="548"/>
+	<SubTexture name="rightguitarloren0008" x="1786" y="0.5" width="548" height="483" rotated="true" frameX="-0.5" frameY="-0" frameWidth="504" frameHeight="548"/>
+	<SubTexture name="rightguitarloren0009" x="1786" y="0.5" width="548" height="483" rotated="true" frameX="-0.5" frameY="-0" frameWidth="504" frameHeight="548"/>
+	<SubTexture name="rightguitarloren0010" x="1786" y="0.5" width="548" height="483" rotated="true" frameX="-0.5" frameY="-0" frameWidth="504" frameHeight="548"/>
+	<SubTexture name="rightguitarloren0011" x="1786" y="0.5" width="548" height="483" rotated="true" frameX="-0.5" frameY="-0" frameWidth="504" frameHeight="548"/>
+	<SubTexture name="rightguitarloren0012" x="1786" y="0.5" width="548" height="483" rotated="true" frameX="-0.5" frameY="-0" frameWidth="504" frameHeight="548"/>
+	<SubTexture name="rightguitarloren0013" x="1786" y="0.5" width="548" height="483" rotated="true" frameX="-0.5" frameY="-0" frameWidth="504" frameHeight="548"/>
+	<SubTexture name="upguitarloren0000" x="0.5" y="0.5" width="603" height="430" rotated="true" frameX="-0" frameY="-0" frameWidth="431" frameHeight="603"/>
+	<SubTexture name="upguitarloren0001" x="0.5" y="0.5" width="603" height="430" rotated="true" frameX="-0" frameY="-0" frameWidth="431" frameHeight="603"/>
+	<SubTexture name="upguitarloren0002" x="604" y="0.5" width="590.5" height="431" rotated="true" frameX="-0" frameY="-12.5" frameWidth="431" frameHeight="603"/>
+	<SubTexture name="upguitarloren0003" x="604" y="0.5" width="590.5" height="431" rotated="true" frameX="-0" frameY="-12.5" frameWidth="431" frameHeight="603"/>
+	<SubTexture name="upguitarloren0004" x="1195" y="0.5" width="590.5" height="431" rotated="true" frameX="-0" frameY="-12.5" frameWidth="431" frameHeight="603"/>
+	<SubTexture name="upguitarloren0005" x="1195" y="0.5" width="590.5" height="431" rotated="true" frameX="-0" frameY="-12.5" frameWidth="431" frameHeight="603"/>
+	<SubTexture name="upguitarloren0006" x="1195" y="0.5" width="590.5" height="431" rotated="true" frameX="-0" frameY="-12.5" frameWidth="431" frameHeight="603"/>
+	<SubTexture name="upguitarloren0007" x="1195" y="0.5" width="590.5" height="431" rotated="true" frameX="-0" frameY="-12.5" frameWidth="431" frameHeight="603"/>
+	<SubTexture name="upguitarloren0008" x="1195" y="0.5" width="590.5" height="431" rotated="true" frameX="-0" frameY="-12.5" frameWidth="431" frameHeight="603"/>
+	<SubTexture name="upguitarloren0009" x="1195" y="0.5" width="590.5" height="431" rotated="true" frameX="-0" frameY="-12.5" frameWidth="431" frameHeight="603"/>
+	<SubTexture name="upguitarloren0010" x="1195" y="0.5" width="590.5" height="431" rotated="true" frameX="-0" frameY="-12.5" frameWidth="431" frameHeight="603"/>
+	<SubTexture name="upguitarloren0011" x="1195" y="0.5" width="590.5" height="431" rotated="true" frameX="-0" frameY="-12.5" frameWidth="431" frameHeight="603"/>
+	<SubTexture name="upguitarloren0012" x="1195" y="0.5" width="590.5" height="431" rotated="true" frameX="-0" frameY="-12.5" frameWidth="431" frameHeight="603"/>
+	<SubTexture name="upguitarloren0013" x="1195" y="0.5" width="590.5" height="431" rotated="true" frameX="-0" frameY="-12.5" frameWidth="431" frameHeight="603"/>
+</TextureAtlas>

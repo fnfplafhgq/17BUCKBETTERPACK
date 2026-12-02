@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="kevin.png">
+<SubTexture name="down0000" x="0" y="0" width="306" height="282" frameX="-166" frameY="-154" frameWidth="640" frameHeight="480" />
+<SubTexture name="down0001" x="306" y="0" width="306" height="287" frameX="-181" frameY="-139" frameWidth="640" frameHeight="480" />
+<SubTexture name="idle0000" x="612" y="0" width="215" height="308" frameX="-202" frameY="-109" frameWidth="640" frameHeight="480" />
+<SubTexture name="idle0001" x="0" y="308" width="215" height="308" frameX="-202" frameY="-109" frameWidth="640" frameHeight="480" />
+<SubTexture name="left0000" x="215" y="308" width="316" height="285" frameX="-88" frameY="-136" frameWidth="640" frameHeight="480" />
+<SubTexture name="left0001" x="531" y="308" width="298" height="286" frameX="-104" frameY="-134" frameWidth="640" frameHeight="480" />
+<SubTexture name="right0000" x="0" y="616" width="266" height="302" frameX="-242" frameY="-122" frameWidth="640" frameHeight="480" />
+<SubTexture name="right0001" x="266" y="616" width="259" height="303" frameX="-244" frameY="-118" frameWidth="640" frameHeight="480" />
+<SubTexture name="up0000" x="525" y="616" width="195" height="412" frameX="-225" frameY="-39" frameWidth="640" frameHeight="480" />
+<SubTexture name="up0001" x="0" y="1028" width="214" height="355" frameX="-212" frameY="-61" frameWidth="640" frameHeight="480" />
+</TextureAtlas>

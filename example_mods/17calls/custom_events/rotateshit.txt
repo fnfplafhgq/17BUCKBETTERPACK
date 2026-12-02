@@ -1,0 +1,2 @@
+v1 = "on" to turn on, leave blank to disable
+v2 = Speed (might need to be a high value)

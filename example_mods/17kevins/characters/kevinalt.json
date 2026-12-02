@@ -1,0 +1,63 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [-17, -7],
+			"anim": "idle",
+			"fps": 12,
+			"name": "altIdle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [26, -22],
+			"anim": "singLEFT",
+			"fps": 12,
+			"name": "altLEFT",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [8, -80],
+			"anim": "singDOWN",
+			"fps": 12,
+			"name": "altDOWN",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-62, 69],
+			"anim": "singUP",
+			"fps": 12,
+			"name": "altUP",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-105, -22],
+			"anim": "singRIGHT",
+			"fps": 12,
+			"name": "altRIGHT",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [133, -24],
+			"anim": "singLEFT-dance",
+			"fps": 12,
+			"name": "danceLEFT",
+			"indices": []
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/kevin/alt",
+	"position": [-170, -160],
+	"healthicon": "kevin",
+	"flip_x": false,
+	"healthbar_colors": [111, 98, 162],
+	"camera_position": [20, -50],
+	"sing_duration": 6,
+	"scale": 1,
+	"_editor_isPlayer": false
+}

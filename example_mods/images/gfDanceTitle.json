@@ -1,0 +1,9 @@
+{	
+	"titlex":180,
+	"titley":100,
+	"startx":430,
+	"starty":576,
+	"gfx":-50,
+	"gfy":280,
+	"backgroundSprite":"TitleMenuBG",
+}

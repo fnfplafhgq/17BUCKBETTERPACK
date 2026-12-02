@@ -1,0 +1,2 @@
+Value 1: Cam Name (leave empty for Main Cam)
+Value 2: [Zoom, Time, TweenType]

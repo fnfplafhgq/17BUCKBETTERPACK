@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="gowl.png">
+	<!-- Created with Adobe Animate version 22.0.0.93 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="growl down0000" x="0" y="0" width="640" height="567"/>
+	<SubTexture name="growl down0001" x="0" y="0" width="640" height="567"/>
+	<SubTexture name="growl down0002" x="640" y="0" width="640" height="567"/>
+	<SubTexture name="growl down0003" x="640" y="0" width="640" height="567"/>
+	<SubTexture name="growl down0004" x="640" y="0" width="640" height="567"/>
+	<SubTexture name="growl down0005" x="640" y="0" width="640" height="567"/>
+	<SubTexture name="growl down miss0000" x="1280" y="0" width="639" height="725"/>
+	<SubTexture name="growl down miss0001" x="1280" y="0" width="639" height="725"/>
+	<SubTexture name="growl down miss0002" x="1919" y="0" width="639" height="725"/>
+	<SubTexture name="growl down miss0003" x="1919" y="0" width="639" height="725"/>
+	<SubTexture name="growl down miss0004" x="2558" y="0" width="639" height="725"/>
+	<SubTexture name="growl down miss0005" x="2558" y="0" width="639" height="725"/>
+	<SubTexture name="growl down miss0006" x="2558" y="0" width="639" height="725"/>
+	<SubTexture name="growl idle0000" x="3197" y="0" width="513" height="688"/>
+	<SubTexture name="growl idle0001" x="3197" y="0" width="513" height="688"/>
+	<SubTexture name="growl idle0002" x="0" y="725" width="513" height="688"/>
+	<SubTexture name="growl idle0003" x="0" y="725" width="513" height="688"/>
+	<SubTexture name="growl idle0004" x="513" y="725" width="513" height="688"/>
+	<SubTexture name="growl idle0005" x="513" y="725" width="513" height="688"/>
+	<SubTexture name="growl idle0006" x="1026" y="725" width="513" height="688"/>
+	<SubTexture name="growl idle0007" x="1026" y="725" width="513" height="688"/>
+	<SubTexture name="growl idle0008" x="1539" y="725" width="513" height="688"/>
+	<SubTexture name="growl idle0009" x="1539" y="725" width="513" height="688"/>
+	<SubTexture name="growl idle0010" x="1539" y="725" width="513" height="688"/>
+	<SubTexture name="growl idle0011" x="1539" y="725" width="513" height="688"/>
+	<SubTexture name="growl idle0012" x="1539" y="725" width="513" height="688"/>
+	<SubTexture name="growl idle0013" x="1539" y="725" width="513" height="688"/>
+	<SubTexture name="growl left0000" x="2052" y="725" width="633" height="662"/>
+	<SubTexture name="growl left0001" x="2052" y="725" width="633" height="662"/>
+	<SubTexture name="growl left0002" x="2685" y="725" width="633" height="662"/>
+	<SubTexture name="growl left0003" x="2685" y="725" width="633" height="662"/>
+	<SubTexture name="growl left0004" x="2685" y="725" width="633" height="662"/>
+	<SubTexture name="growl left0005" x="2685" y="725" width="633" height="662"/>
+	<SubTexture name="growl left miss0000" x="3318" y="725" width="626" height="697"/>
+	<SubTexture name="growl left miss0001" x="3318" y="725" width="626" height="697"/>
+	<SubTexture name="growl left miss0002" x="0" y="1422" width="626" height="697"/>
+	<SubTexture name="growl left miss0003" x="0" y="1422" width="626" height="697"/>
+	<SubTexture name="growl left miss0004" x="626" y="1422" width="626" height="697"/>
+	<SubTexture name="growl left miss0005" x="626" y="1422" width="626" height="697"/>
+	<SubTexture name="growl left miss0006" x="626" y="1422" width="626" height="697"/>
+	<SubTexture name="growl right0000" x="1252" y="1422" width="681" height="683"/>
+	<SubTexture name="growl right0001" x="1252" y="1422" width="681" height="683"/>
+	<SubTexture name="growl right0002" x="1933" y="1422" width="681" height="683"/>
+	<SubTexture name="growl right0003" x="1933" y="1422" width="681" height="683"/>
+	<SubTexture name="growl right0004" x="1933" y="1422" width="681" height="683"/>
+	<SubTexture name="growl right0005" x="1933" y="1422" width="681" height="683"/>
+	<SubTexture name="growl right miss0000" x="2614" y="1422" width="680" height="711"/>
+	<SubTexture name="growl right miss0001" x="2614" y="1422" width="680" height="711"/>
+	<SubTexture name="growl right miss0002" x="3294" y="1422" width="680" height="711"/>
+	<SubTexture name="growl right miss0003" x="3294" y="1422" width="680" height="711"/>
+	<SubTexture name="growl right miss0004" x="0" y="2133" width="680" height="711"/>
+	<SubTexture name="growl right miss0005" x="0" y="2133" width="680" height="711"/>
+	<SubTexture name="growl right miss0006" x="0" y="2133" width="680" height="711"/>
+	<SubTexture name="growl up0000" x="680" y="2133" width="436" height="813"/>
+	<SubTexture name="growl up0001" x="680" y="2133" width="436" height="813"/>
+	<SubTexture name="growl up0002" x="1116" y="2133" width="436" height="813"/>
+	<SubTexture name="growl up0003" x="1116" y="2133" width="436" height="813"/>
+	<SubTexture name="growl up0004" x="1116" y="2133" width="436" height="813"/>
+	<SubTexture name="growl up0005" x="1116" y="2133" width="436" height="813"/>
+	<SubTexture name="growl up miss0000" x="1552" y="2133" width="426" height="812"/>
+	<SubTexture name="growl up miss0001" x="1552" y="2133" width="426" height="812"/>
+	<SubTexture name="growl up miss0002" x="1978" y="2133" width="426" height="812"/>
+	<SubTexture name="growl up miss0003" x="1978" y="2133" width="426" height="812"/>
+	<SubTexture name="growl up miss0004" x="2404" y="2133" width="426" height="812"/>
+	<SubTexture name="growl up miss0005" x="2404" y="2133" width="426" height="812"/>
+	<SubTexture name="growl up miss0006" x="2404" y="2133" width="426" height="812"/>
+</TextureAtlas>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<TextureAtlas imagePath="requiemColorized.png">
+	
+	<SubTexture name="idle0000" x="0" y="0" width="399" height="451"/>
+	<SubTexture name="idle0001" x="401" y="0" width="399" height="451"/>
+	
+	<SubTexture name="singLEFT0000" x="1604" y="0" width="399" height="451"/>
+	<SubTexture name="singLEFT0001" x="2005" y="0" width="399" height="451"/>
+	
+	<SubTexture name="singDOWN0000" x="802" y="0" width="399" height="451"/>
+	<SubTexture name="singDOWN0001" x="1203" y="0" width="399" height="451"/>
+	
+	<SubTexture name="singUP0000" x="3208" y="0" width="399" height="451"/>
+	<SubTexture name="singUP0001" x="3609" y="0" width="399" height="451"/>
+	
+	<SubTexture name="singRIGHT0000" x="2406" y="0" width="399" height="451"/>
+	<SubTexture name="singRIGHT0001" x="2807" y="0" width="399" height="451"/>
+	
+</TextureAtlas>

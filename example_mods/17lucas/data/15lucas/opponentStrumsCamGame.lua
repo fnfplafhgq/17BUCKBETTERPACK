@@ -1,0 +1,72 @@
+offset = 125
+function onCreatePost()
+	runHaxeCode([[
+		for (strum in opponentStrums)
+		{
+			strum.cameras = [camGame];
+			strum.scrollFactor.set(1,1);
+		}
+
+		for (note in unspawnNotes)
+		{
+			if (!note.mustPress)
+			{
+				note.cameras = [camGame];
+				note.scrollFactor.set(1,1);
+			}
+		};
+	]])
+end
+
+function onCreate()
+	setProperty('skipArrowStartTween', true)
+	runTimer('start',0.01)
+end
+
+function onUpdatePost()
+	for i =0,3 do
+		setPropertyFromGroup('strumLineNotes',i,'alpha',0.5)
+	end
+end
+
+function onSpawnNote(id, noteData, noteType, isSustainNote, strumTime)
+	if isSustainNote then return end
+	runHaxeCode("var n = notes.members[" .. id .. "]; if (n != null) { notes.remove(n, true); notes.add(n); }")
+end
+
+function onTimerCompleted(tag)
+	if tag == 'start' then
+		for i =0,3 do
+			setPropertyFromGroup('strumLineNotes',i,'x', 150 + i*offset)
+			if downscroll then
+				setPropertyFromGroup('strumLineNotes',i,'y',850)
+			else
+				setPropertyFromGroup('strumLineNotes', 0, 'y', 110)
+				setPropertyFromGroup('strumLineNotes', 1, 'y', 120)
+				setPropertyFromGroup('strumLineNotes', 2, 'y', 130)
+				setPropertyFromGroup('strumLineNotes', 3, 'y', 140)
+			end
+			setPropertyFromGroup('strumLineNotes',i,'scale.x',0.8)
+			setPropertyFromGroup('strumLineNotes',i,'scale.y',0.8)
+		end
+
+		runHaxeCode([[
+			for (note in unspawnNotes)
+			{
+				if (note.mustPress) continue;
+
+				var oldScale = note.scale.x;
+				note.scale.x = 0.8;
+
+				if (!note.isSustainNote)
+				{
+					note.scale.y = 0.8;
+				}
+				else if (note.animation.curAnim != null && note.animation.curAnim.name.indexOf('end') != -1)
+				{
+					note.scale.y *= 0.8 / oldScale;
+				}
+			}
+		]])
+	end
+end

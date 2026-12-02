@@ -1,0 +1,80 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "4442",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				228,
+				13
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "lefy",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				20,
+				-163
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "DOWNERDD",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				60,
+				140
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-60,
+				-141
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "nigga",
+			"indices": []
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/RealDarkar_ASSets",
+	"position": [
+		-155,
+		-125
+	],
+	"healthicon": "real-darkar",
+	"flip_x": false,
+	"healthbar_colors": [
+		255,
+		129,
+		0
+	],
+	"camera_position": [
+		-50,
+		-75
+	],
+	"sing_duration": 4,
+	"scale": 1,
+	"_editor_isPlayer": false
+}

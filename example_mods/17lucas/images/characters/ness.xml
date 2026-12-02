@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="ness.png">
+<SubTexture name="down0000" x="0" y="0" width="394" height="513" frameX="-85" frameY="-117" frameWidth="640" frameHeight="640" />
+<SubTexture name="down0001" x="394" y="0" width="394" height="519" frameX="-91" frameY="-112" frameWidth="640" frameHeight="640" />
+<SubTexture name="idle0000" x="788" y="0" width="399" height="612" frameX="-77" frameY="-15" frameWidth="640" frameHeight="640" />
+<SubTexture name="left0000" x="0" y="612" width="461" height="610" frameX="-12" frameY="-19" frameWidth="640" frameHeight="640" />
+<SubTexture name="left0001" x="461" y="612" width="450" height="611" frameX="-28" frameY="-19" frameWidth="640" frameHeight="640" />
+<SubTexture name="right0000" x="911" y="612" width="380" height="581" frameX="-143" frameY="-45" frameWidth="640" frameHeight="640" />
+<SubTexture name="right0001" x="0" y="1223" width="373" height="582" frameX="-129" frameY="-45" frameWidth="640" frameHeight="640" />
+<SubTexture name="up0000" x="373" y="1223" width="428" height="629" frameX="-113" frameY="-7" frameWidth="640" frameHeight="640" />
+<SubTexture name="up0001" x="801" y="1223" width="432" height="627" frameX="-105" frameY="-10" frameWidth="640" frameHeight="640" />
+</TextureAtlas>

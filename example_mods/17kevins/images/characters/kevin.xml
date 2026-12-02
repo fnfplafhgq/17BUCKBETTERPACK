@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TextureAtlas imagePath="kevin.png">
+	<!-- Created with Adobe Flash CS6 version 12.0.0.481 -->
+	<!-- http://www.adobe.com/products/flash.html -->
+	<SubTexture name="alt down0000" x="3842" y="0" width="772" height="950" frameX="0" frameY="-12" frameWidth="772" frameHeight="962"/>
+	<SubTexture name="alt down0001" x="3842" y="0" width="772" height="950" frameX="0" frameY="-12" frameWidth="772" frameHeight="962"/>
+	<SubTexture name="alt down0002" x="4614" y="0" width="726" height="962" frameX="-22" frameY="0" frameWidth="772" frameHeight="962"/>
+	<SubTexture name="alt down0003" x="4614" y="0" width="726" height="962" frameX="-22" frameY="0" frameWidth="772" frameHeight="962"/>
+	<SubTexture name="alt down0004" x="4614" y="0" width="726" height="962" frameX="-22" frameY="0" frameWidth="772" frameHeight="962"/>
+	<SubTexture name="alt left0000" x="5340" y="0" width="702" height="1002" frameX="0" frameY="-5" frameWidth="709" frameHeight="1011"/>
+	<SubTexture name="alt left0001" x="5340" y="0" width="702" height="1002" frameX="0" frameY="-5" frameWidth="709" frameHeight="1011"/>
+	<SubTexture name="alt left0002" x="6042" y="0" width="683" height="1011" frameX="-26" frameY="0" frameWidth="709" frameHeight="1011"/>
+	<SubTexture name="alt left0003" x="6042" y="0" width="683" height="1011" frameX="-26" frameY="0" frameWidth="709" frameHeight="1011"/>
+	<SubTexture name="alt left0004" x="6042" y="0" width="683" height="1011" frameX="-26" frameY="0" frameWidth="709" frameHeight="1011"/>
+	<SubTexture name="alt right0000" x="6725" y="0" width="727" height="1008" frameX="-32" frameY="-9" frameWidth="759" frameHeight="1018"/>
+	<SubTexture name="alt right0001" x="6725" y="0" width="727" height="1008" frameX="-32" frameY="-9" frameWidth="759" frameHeight="1018"/>
+	<SubTexture name="alt right0002" x="0" y="1013" width="750" height="1018" frameX="0" frameY="0" frameWidth="759" frameHeight="1018"/>
+	<SubTexture name="alt right0003" x="0" y="1013" width="750" height="1018" frameX="0" frameY="0" frameWidth="759" frameHeight="1018"/>
+	<SubTexture name="alt right0004" x="0" y="1013" width="750" height="1018" frameX="0" frameY="0" frameWidth="759" frameHeight="1018"/>
+	<SubTexture name="alt right0005" x="0" y="1013" width="750" height="1018" frameX="0" frameY="0" frameWidth="759" frameHeight="1018"/>
+	<SubTexture name="alt right0006" x="0" y="1013" width="750" height="1018" frameX="0" frameY="0" frameWidth="759" frameHeight="1018"/>
+	<SubTexture name="alt up0000" x="750" y="1013" width="597" height="1204" frameX="-72" frameY="0" frameWidth="683" frameHeight="1204"/>
+	<SubTexture name="alt up0001" x="750" y="1013" width="597" height="1204" frameX="-72" frameY="0" frameWidth="683" frameHeight="1204"/>
+	<SubTexture name="alt up0002" x="1347" y="1013" width="683" height="1178" frameX="0" frameY="-24" frameWidth="683" frameHeight="1204"/>
+	<SubTexture name="alt up0003" x="1347" y="1013" width="683" height="1178" frameX="0" frameY="-24" frameWidth="683" frameHeight="1204"/>
+	<SubTexture name="alt up0004" x="1347" y="1013" width="683" height="1178" frameX="0" frameY="-24" frameWidth="683" frameHeight="1204"/>
+	<SubTexture name="kevin down0000" x="2030" y="1013" width="889" height="945" frameX="0" frameY="-1" frameWidth="889" frameHeight="946"/>
+	<SubTexture name="kevin down0001" x="2030" y="1013" width="889" height="945" frameX="0" frameY="-1" frameWidth="889" frameHeight="946"/>
+	<SubTexture name="kevin down0002" x="2919" y="1013" width="827" height="946" frameX="-28" frameY="0" frameWidth="889" frameHeight="946"/>
+	<SubTexture name="kevin down0003" x="2919" y="1013" width="827" height="946" frameX="-28" frameY="0" frameWidth="889" frameHeight="946"/>
+	<SubTexture name="kevin down0004" x="3746" y="1013" width="827" height="946" frameX="-28" frameY="0" frameWidth="889" frameHeight="946"/>
+	<SubTexture name="kevin down0005" x="3746" y="1013" width="827" height="946" frameX="-28" frameY="0" frameWidth="889" frameHeight="946"/>
+	<SubTexture name="kevin down0006" x="4573" y="1013" width="827" height="946" frameX="-28" frameY="0" frameWidth="889" frameHeight="946"/>
+	<SubTexture name="kevin down0007" x="4573" y="1013" width="827" height="946" frameX="-28" frameY="0" frameWidth="889" frameHeight="946"/>
+	<SubTexture name="kevin down0008" x="4573" y="1013" width="827" height="946" frameX="-28" frameY="0" frameWidth="889" frameHeight="946"/>
+	<SubTexture name="kevin kill bf0000" x="0" y="0" width="752" height="984" frameX="-44" frameY="-31" frameWidth="796" frameHeight="1013"/>
+	<SubTexture name="kevin kill bf0001" x="0" y="0" width="752" height="984" frameX="-44" frameY="-31" frameWidth="796" frameHeight="1013"/>
+	<SubTexture name="kevin kill bf0002" x="5400" y="1013" width="760" height="986" frameX="-30" frameY="-31" frameWidth="918" frameHeight="1019"/>
+	<SubTexture name="kevin kill bf0003" x="5400" y="1013" width="760" height="986" frameX="-30" frameY="-31" frameWidth="918" frameHeight="1019"/>
+	<SubTexture name="kevin kill bf0004" x="1512" y="0" width="776" height="1001" frameX="-4" frameY="-16" frameWidth="796" frameHeight="1013"/>
+	<SubTexture name="kevin kill bf0005" x="1512" y="0" width="776" height="1001" frameX="-4" frameY="-16" frameWidth="796" frameHeight="1013"/>
+	<SubTexture name="kevin kill bf0006" x="2288" y="0" width="777" height="1012" frameX="0" frameY="-6" frameWidth="796" frameHeight="1013"/>
+	<SubTexture name="kevin kill bf0007" x="2288" y="0" width="777" height="1012" frameX="0" frameY="-6" frameWidth="796" frameHeight="1013"/>
+	<SubTexture name="kevin kill bf0008" x="6160" y="1013" width="777" height="1013" frameX="0" frameY="-4" frameWidth="918" frameHeight="1019"/>
+	<SubTexture name="kevin kill bf0009" x="6160" y="1013" width="777" height="1013" frameX="0" frameY="-4" frameWidth="918" frameHeight="1019"/>
+	<SubTexture name="kevin kill bf0010" x="6160" y="1013" width="777" height="1013" frameX="0" frameY="-4" frameWidth="918" frameHeight="1019"/>
+	<SubTexture name="kevin kill bf0011" x="6160" y="1013" width="777" height="1013" frameX="0" frameY="-4" frameWidth="918" frameHeight="1019"/>
+	<SubTexture name="kevin kill bf0012" x="6160" y="1013" width="777" height="1013" frameX="0" frameY="-4" frameWidth="918" frameHeight="1019"/>
+	<SubTexture name="kevin kill bf0013" x="6937" y="1013" width="777" height="1013" frameX="0" frameY="-4" frameWidth="918" frameHeight="1019"/>
+	<SubTexture name="kevin kill bf0014" x="0" y="2217" width="775" height="1013" frameX="0" frameY="-4" frameWidth="918" frameHeight="1019"/>
+	<SubTexture name="kevin kill bf0015" x="0" y="2217" width="775" height="1013" frameX="0" frameY="-4" frameWidth="918" frameHeight="1019"/>
+	<SubTexture name="kevin kill bf0016" x="775" y="2217" width="745" height="1013" frameX="0" frameY="-4" frameWidth="918" frameHeight="1019"/>
+	<SubTexture name="kevin kill bf0017" x="1520" y="2217" width="803" height="1013" frameX="0" frameY="-4" frameWidth="918" frameHeight="1019"/>
+	<SubTexture name="kevin kill bf0018" x="1520" y="2217" width="803" height="1013" frameX="0" frameY="-4" frameWidth="918" frameHeight="1019"/>
+	<SubTexture name="kevin kill bf0019" x="2323" y="2217" width="797" height="1013" frameX="0" frameY="-4" frameWidth="918" frameHeight="1019"/>
+	<SubTexture name="kevin kill bf0020" x="2323" y="2217" width="797" height="1013" frameX="0" frameY="-4" frameWidth="918" frameHeight="1019"/>
+	<SubTexture name="kevin kill bf0021" x="3120" y="2217" width="792" height="1013" frameX="0" frameY="-4" frameWidth="918" frameHeight="1019"/>
+	<SubTexture name="kevin kill bf0022" x="3120" y="2217" width="792" height="1013" frameX="0" frameY="-4" frameWidth="918" frameHeight="1019"/>
+	<SubTexture name="kevin kill bf0023" x="3120" y="2217" width="792" height="1013" frameX="0" frameY="-4" frameWidth="918" frameHeight="1019"/>
+	<SubTexture name="kevin kill bf0024" x="3120" y="2217" width="792" height="1013" frameX="0" frameY="-4" frameWidth="918" frameHeight="1019"/>
+	<SubTexture name="kevin kill bf0025" x="3120" y="2217" width="792" height="1013" frameX="0" frameY="-4" frameWidth="918" frameHeight="1019"/>
+	<SubTexture name="kevin kill bf0026" x="3120" y="2217" width="792" height="1013" frameX="0" frameY="-4" frameWidth="918" frameHeight="1019"/>
+	<SubTexture name="kevin kill bf0027" x="3120" y="2217" width="792" height="1013" frameX="0" frameY="-4" frameWidth="918" frameHeight="1019"/>
+	<SubTexture name="kevin kill bf0028" x="3120" y="2217" width="792" height="1013" frameX="0" frameY="-4" frameWidth="918" frameHeight="1019"/>
+	<SubTexture name="kevin kill bf0029" x="3120" y="2217" width="792" height="1013" frameX="0" frameY="-4" frameWidth="918" frameHeight="1019"/>
+	<SubTexture name="kevin kill bf0030" x="3120" y="2217" width="792" height="1013" frameX="0" frameY="-4" frameWidth="918" frameHeight="1019"/>
+	<SubTexture name="kevin kill bf0031" x="3120" y="2217" width="792" height="1013" frameX="0" frameY="-4" frameWidth="918" frameHeight="1019"/>
+	<SubTexture name="kevin kill bf0032" x="3120" y="2217" width="792" height="1013" frameX="0" frameY="-4" frameWidth="918" frameHeight="1019"/>
+	<SubTexture name="kevin kill bf0033" x="3120" y="2217" width="792" height="1013" frameX="0" frameY="-4" frameWidth="918" frameHeight="1019"/>
+	<SubTexture name="kevin kill bf0034" x="3120" y="2217" width="792" height="1013" frameX="0" frameY="-4" frameWidth="918" frameHeight="1019"/>
+	<SubTexture name="kevin kill bf0035" x="3120" y="2217" width="792" height="1013" frameX="0" frameY="-4" frameWidth="918" frameHeight="1019"/>
+	<SubTexture name="kevin kill bf0036" x="3120" y="2217" width="792" height="1013" frameX="0" frameY="-4" frameWidth="918" frameHeight="1019"/>
+	<SubTexture name="kevin kill bf0037" x="3120" y="2217" width="792" height="1013" frameX="0" frameY="-4" frameWidth="918" frameHeight="1019"/>
+	<SubTexture name="kevin kill bf0038" x="3120" y="2217" width="792" height="1013" frameX="0" frameY="-4" frameWidth="918" frameHeight="1019"/>
+	<SubTexture name="kevin kill bf0039" x="3120" y="2217" width="792" height="1013" frameX="0" frameY="-4" frameWidth="918" frameHeight="1019"/>
+	<SubTexture name="kevin kill bf0040" x="3120" y="2217" width="792" height="1013" frameX="0" frameY="-4" frameWidth="918" frameHeight="1019"/>
+	<SubTexture name="kevin kill bf0041" x="3120" y="2217" width="792" height="1013" frameX="0" frameY="-4" frameWidth="918" frameHeight="1019"/>
+	<SubTexture name="kevin kill bf0042" x="3120" y="2217" width="792" height="1013" frameX="0" frameY="-4" frameWidth="918" frameHeight="1019"/>
+	<SubTexture name="kevin kill bf0043" x="3120" y="2217" width="792" height="1013" frameX="0" frameY="-4" frameWidth="918" frameHeight="1019"/>
+	<SubTexture name="kevin kill bf0044" x="3120" y="2217" width="792" height="1013" frameX="0" frameY="-4" frameWidth="918" frameHeight="1019"/>
+	<SubTexture name="kevin kill bf0045" x="3912" y="2217" width="842" height="1006" frameX="0" frameY="-13" frameWidth="918" frameHeight="1019"/>
+	<SubTexture name="kevin kill bf0046" x="4754" y="2217" width="918" height="1006" frameX="0" frameY="-13" frameWidth="918" frameHeight="1019"/>
+	<SubTexture name="kevin kill bf0047" x="5672" y="2217" width="844" height="1018" frameX="0" frameY="0" frameWidth="918" frameHeight="1019"/>
+	<SubTexture name="kevin kill bf0048" x="5672" y="2217" width="844" height="1018" frameX="0" frameY="0" frameWidth="918" frameHeight="1019"/>
+	<SubTexture name="kevin kill bf0049" x="6516" y="2217" width="772" height="1013" frameX="0" frameY="-4" frameWidth="918" frameHeight="1019"/>
+	<SubTexture name="kevin kill bf0050" x="6516" y="2217" width="772" height="1013" frameX="0" frameY="-4" frameWidth="918" frameHeight="1019"/>
+	<SubTexture name="kevin kill bf0051" x="7288" y="2217" width="774" height="1013" frameX="0" frameY="-4" frameWidth="918" frameHeight="1019"/>
+	<SubTexture name="kevin kill bf0052" x="7288" y="2217" width="774" height="1013" frameX="0" frameY="-4" frameWidth="918" frameHeight="1019"/>
+	<SubTexture name="kevin kill bf0053" x="7288" y="2217" width="774" height="1013" frameX="0" frameY="-4" frameWidth="918" frameHeight="1019"/>
+	<SubTexture name="kevin kill bf0054" x="7288" y="2217" width="774" height="1013" frameX="0" frameY="-4" frameWidth="918" frameHeight="1019"/>
+	<SubTexture name="kevin kill bf0055" x="7288" y="2217" width="774" height="1013" frameX="0" frameY="-4" frameWidth="918" frameHeight="1019"/>
+	<SubTexture name="kevin left0000" x="0" y="3235" width="770" height="989" frameX="0" frameY="-13" frameWidth="796" frameHeight="1002"/>
+	<SubTexture name="kevin left0001" x="0" y="3235" width="770" height="989" frameX="0" frameY="-13" frameWidth="796" frameHeight="1002"/>
+	<SubTexture name="kevin left0002" x="770" y="3235" width="789" height="1002" frameX="-7" frameY="0" frameWidth="796" frameHeight="1002"/>
+	<SubTexture name="kevin left0003" x="770" y="3235" width="789" height="1002" frameX="-7" frameY="0" frameWidth="796" frameHeight="1002"/>
+	<SubTexture name="kevin left0004" x="1559" y="3235" width="789" height="1002" frameX="-7" frameY="0" frameWidth="796" frameHeight="1002"/>
+	<SubTexture name="kevin left0005" x="1559" y="3235" width="789" height="1002" frameX="-7" frameY="0" frameWidth="796" frameHeight="1002"/>
+	<SubTexture name="kevin left0006" x="2348" y="3235" width="789" height="1002" frameX="-7" frameY="0" frameWidth="796" frameHeight="1002"/>
+	<SubTexture name="kevin left0007" x="2348" y="3235" width="789" height="1002" frameX="-7" frameY="0" frameWidth="796" frameHeight="1002"/>
+	<SubTexture name="kevin left0008" x="2348" y="3235" width="789" height="1002" frameX="-7" frameY="0" frameWidth="796" frameHeight="1002"/>
+	<SubTexture name="kevin right0000" x="3137" y="3235" width="847" height="1051" frameX="-8" frameY="0" frameWidth="855" frameHeight="1051"/>
+	<SubTexture name="kevin right0001" x="3137" y="3235" width="847" height="1051" frameX="-8" frameY="0" frameWidth="855" frameHeight="1051"/>
+	<SubTexture name="kevin right0002" x="3984" y="3235" width="839" height="1046" frameX="0" frameY="-3" frameWidth="855" frameHeight="1051"/>
+	<SubTexture name="kevin right0003" x="3984" y="3235" width="839" height="1046" frameX="0" frameY="-3" frameWidth="855" frameHeight="1051"/>
+	<SubTexture name="kevin right0004" x="4823" y="3235" width="839" height="1046" frameX="0" frameY="-3" frameWidth="855" frameHeight="1051"/>
+	<SubTexture name="kevin right0005" x="4823" y="3235" width="839" height="1046" frameX="0" frameY="-3" frameWidth="855" frameHeight="1051"/>
+	<SubTexture name="kevin right0006" x="5662" y="3235" width="839" height="1046" frameX="0" frameY="-3" frameWidth="855" frameHeight="1051"/>
+	<SubTexture name="kevin right0007" x="5662" y="3235" width="839" height="1046" frameX="0" frameY="-3" frameWidth="855" frameHeight="1051"/>
+	<SubTexture name="kevin right0008" x="6501" y="3235" width="839" height="1046" frameX="0" frameY="-3" frameWidth="855" frameHeight="1051"/>
+	<SubTexture name="kevin right0009" x="6501" y="3235" width="839" height="1046" frameX="0" frameY="-3" frameWidth="855" frameHeight="1051"/>
+	<SubTexture name="kevin right0010" x="6501" y="3235" width="839" height="1046" frameX="0" frameY="-3" frameWidth="855" frameHeight="1051"/>
+	<SubTexture name="kevin right0011" x="6501" y="3235" width="839" height="1046" frameX="0" frameY="-3" frameWidth="855" frameHeight="1051"/>
+	<SubTexture name="kevin up0000" x="7340" y="3235" width="705" height="1115" frameX="-18" frameY="0" frameWidth="743" frameHeight="1117"/>
+	<SubTexture name="kevin up0001" x="7340" y="3235" width="705" height="1115" frameX="-18" frameY="0" frameWidth="743" frameHeight="1117"/>
+	<SubTexture name="kevin up0002" x="0" y="4350" width="743" height="1095" frameX="0" frameY="-22" frameWidth="743" frameHeight="1117"/>
+	<SubTexture name="kevin up0003" x="0" y="4350" width="743" height="1095" frameX="0" frameY="-22" frameWidth="743" frameHeight="1117"/>
+	<SubTexture name="kevin up0004" x="743" y="4350" width="743" height="1095" frameX="0" frameY="-22" frameWidth="743" frameHeight="1117"/>
+	<SubTexture name="kevin up0005" x="743" y="4350" width="743" height="1095" frameX="0" frameY="-22" frameWidth="743" frameHeight="1117"/>
+	<SubTexture name="kevin up0006" x="1486" y="4350" width="743" height="1095" frameX="0" frameY="-22" frameWidth="743" frameHeight="1117"/>
+	<SubTexture name="kevin up0007" x="1486" y="4350" width="743" height="1095" frameX="0" frameY="-22" frameWidth="743" frameHeight="1117"/>
+	<SubTexture name="kevin up0008" x="1486" y="4350" width="743" height="1095" frameX="0" frameY="-22" frameWidth="743" frameHeight="1117"/>
+	<SubTexture name="kevinidle0000" x="0" y="0" width="752" height="984" frameX="-44" frameY="-27" frameWidth="796" frameHeight="1013"/>
+	<SubTexture name="kevinidle0001" x="0" y="0" width="752" height="984" frameX="-44" frameY="-27" frameWidth="796" frameHeight="1013"/>
+	<SubTexture name="kevinidle0002" x="752" y="0" width="760" height="986" frameX="-30" frameY="-27" frameWidth="796" frameHeight="1013"/>
+	<SubTexture name="kevinidle0003" x="752" y="0" width="760" height="986" frameX="-30" frameY="-27" frameWidth="796" frameHeight="1013"/>
+	<SubTexture name="kevinidle0004" x="1512" y="0" width="776" height="1001" frameX="-4" frameY="-12" frameWidth="796" frameHeight="1013"/>
+	<SubTexture name="kevinidle0005" x="1512" y="0" width="776" height="1001" frameX="-4" frameY="-12" frameWidth="796" frameHeight="1013"/>
+	<SubTexture name="kevinidle0006" x="2288" y="0" width="777" height="1012" frameX="0" frameY="-1" frameWidth="796" frameHeight="1013"/>
+	<SubTexture name="kevinidle0007" x="2288" y="0" width="777" height="1012" frameX="0" frameY="-1" frameWidth="796" frameHeight="1013"/>
+	<SubTexture name="kevinidle0008" x="3065" y="0" width="777" height="1013" frameX="0" frameY="0" frameWidth="796" frameHeight="1013"/>
+	<SubTexture name="kevinidle0009" x="3065" y="0" width="777" height="1013" frameX="0" frameY="0" frameWidth="796" frameHeight="1013"/>
+	<SubTexture name="kevinidle0010" x="3065" y="0" width="777" height="1013" frameX="0" frameY="0" frameWidth="796" frameHeight="1013"/>
+	<SubTexture name="kevinidle0011" x="3065" y="0" width="777" height="1013" frameX="0" frameY="0" frameWidth="796" frameHeight="1013"/>
+	<SubTexture name="kevinidle0012" x="3065" y="0" width="777" height="1013" frameX="0" frameY="0" frameWidth="796" frameHeight="1013"/>
+	<SubTexture name="kevinidle0013" x="3065" y="0" width="777" height="1013" frameX="0" frameY="0" frameWidth="796" frameHeight="1013"/>
+</TextureAtlas>

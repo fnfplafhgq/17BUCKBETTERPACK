@@ -1,0 +1,134 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				120,
+				230
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "manzanin idle"
+		},
+		{
+			"offsets": [
+				211,
+				341
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "manzanin left"
+		},
+		{
+			"offsets": [
+				278,
+				160
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "manzanin down"
+		},
+		{
+			"offsets": [
+				-34,
+				234
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "manzanin right"
+		},
+		{
+			"offsets": [
+				199,
+				352
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [
+				0,
+				1,
+				2,
+				3
+			],
+			"name": "manzanin up"
+		},
+		{
+			"offsets": [
+				190,
+				207
+			],
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				4,
+				4,
+				4,
+				4,
+				4,
+				4,
+				4,
+				4,
+				4,
+				4,
+				4,
+				4,
+				4,
+				4,
+				4,
+				4,
+				4,
+				4,
+				4,
+				4,
+				4,
+				4,
+				4,
+				4,
+				4,
+				4,
+				4,
+				4,
+				4,
+				4,
+				4,
+				4
+			],
+			"fps": 24,
+			"anim": "disparar",
+			"loop": false,
+			"name": "disparazr"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/manzanin_pensador",
+	"position": [
+		30,
+		300
+	],
+	"healthicon": "manza",
+	"flip_x": false,
+	"healthbar_colors": [
+		56,
+		22,
+		4
+	],
+	"camera_position": [
+		-150,
+		-130
+	],
+	"sing_duration": 6.1,
+	"scale": 1,
+	"_editor_isPlayer": false
+}

@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="azcurtai.png">
+<SubTexture name="idle0000" x="0" y="0" width="346" height="547" frameX="-158" frameY="-82" frameWidth="640" frameHeight="640" />
+<SubTexture name="left0000" x="346" y="0" width="400" height="548" frameX="-109" frameY="-85" frameWidth="640" frameHeight="640" />
+<SubTexture name="left0001" x="746" y="0" width="396" height="549" frameX="-111" frameY="-84" frameWidth="640" frameHeight="640" />
+<SubTexture name="down0000" x="0" y="549" width="449" height="532" frameX="-128" frameY="-98" frameWidth="640" frameHeight="640" />
+<SubTexture name="down0001" x="449" y="549" width="430" height="449" frameX="-135" frameY="-182" frameWidth="640" frameHeight="640" />
+<SubTexture name="up0000" x="879" y="549" width="343" height="579" frameX="-147" frameY="-46" frameWidth="640" frameHeight="640" />
+<SubTexture name="up0001" x="0" y="1128" width="354" height="574" frameX="-138" frameY="-50" frameWidth="640" frameHeight="640" />
+<SubTexture name="right0000" x="354" y="1128" width="436" height="515" frameX="-182" frameY="-115" frameWidth="640" frameHeight="640" />
+<SubTexture name="right0001" x="790" y="1128" width="433" height="524" frameX="-171" frameY="-107" frameWidth="640" frameHeight="640" />
+</TextureAtlas>
